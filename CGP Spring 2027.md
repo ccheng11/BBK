@@ -34,11 +34,11 @@ Each seminar uses small-group discussion to help you consolidate what you have l
 
 ## Assessment
 
- - Learning journal I (20%): Use concepts from any week of the module to explain one of the events covered in *The Economist*'s "The World This Year" (2026), to be published in mid-December 2026.
+ - Learning journal I (20%): Use concepts from any week of the module to explain one of the events covered in *The Economist*'s "The World This Year" (2026), to be published in mid-December 2026. Questions TBD.
 
- - Learning journal II (20%): A reflection on the mock constitutional design.
+ - Learning journal II (20%): A reflection on the mock constitutional design. Questions TBD.
 
- - In-person exam (60%): 3 hours, in class (date TBD).
+ - In-person exam (60%): 3 hours, in class (date TBD). Questions TBD.
 
 ## Readings and additional references
 
