@@ -96,38 +96,42 @@ More specifically, each week's readings are organized into three types. Each typ
  - [The Conversation UK](https://theconversation.com/uk): academics write on current affairs for a general audience
  - [VoxDev](https://voxdev.org/): research summaries on development economics and political economy
 
-### Area studies centers under UoL
+### UoL area studies centers 
+
+## Area studies centres across the University of London
 
 **LSE**
 
- - [Africa at LSE](https://blogs.lse.ac.uk/africaatlse/)
- - [South Asia at LSE](https://blogs.lse.ac.uk/southasia/)
- - [LSE Latin America and Caribbean](https://blogs.lse.ac.uk/latamcaribbean/)
- - [LSE Middle East Centre Blog](https://blogs.lse.ac.uk/mec/)
- - [EUROPP: European Politics and Policy](https://blogs.lse.ac.uk/europpblog/)
- - [USAPP: American Politics and Policy](https://blogs.lse.ac.uk/usappblog/)
+ - [Saw Swee Hock Southeast Asia Centre](https://www.lse.ac.uk/seac)
+ - [Phelan United States Centre](https://www.lse.ac.uk/united-states)
+ - [Latin America and Caribbean Centre](https://www2.lse.ac.uk/lacc/about-us)
+ - [Firoz Lalji Institute for Africa](https://www.lse.ac.uk/africa)
+ - [European Institute](https://www.lse.ac.uk/european-institute/about-us.aspx)
 
 **SOAS**
 
- - [SOAS China Institute](https://blogs.soas.ac.uk/china-institute/)
- - [SOAS South Asia Institute](https://blogs.soas.ac.uk/ssai-notes/)
+ - [SOAS China Institute](https://www.soas.ac.uk/china-institute/)
+ - [SOAS South Asia Institute](https://www.soas.ac.uk/south-asia-institute/)
+ - [SOAS Middle East Institute](https://www.soas.ac.uk/smei)
 
 **UCL**
 
- - [UCL Institute of the Americas](https://blogs.ucl.ac.uk/americas-blog/)
- - [UCL Centre on US Politics (CUSP)](https://www.ucl.ac.uk/social-historical-sciences/centre-us-politics)
- - [UCL School of Slavonic and East European Studies](https://blogs.ucl.ac.uk/ssees/)
- - [UCL European Institute](https://ucleuropeblog.com/)
+ - [Institute of the Americas](https://www.ucl.ac.uk/social-historical-sciences/institute-americas)
+ - [Centre on US Politics (CUSP)](https://www.ucl.ac.uk/social-historical-sciences/centre-us-politics)
+ - [School of Slavonic and East European Studies (SSEES)](https://www.ucl.ac.uk/arts-humanities/ssees/research/research-centres-and-seminar-series), including the Centre for the Study of Central Europe and the Centre for South-East European Studies
+ - [European Institute](https://www.ucl.ac.uk/european-institute/)
 
 **KCL**
 
- - [King's Russia Institute](https://www.kcl.ac.uk/kri)
- - [Lau China Institute](https://www.kcl.ac.uk/lci/about/news)
+ - [Lau China Institute](https://www.kcl.ac.uk/lci)
+ - [King's India Institute](https://www.kcl.ac.uk/india)
+ - [King's Brazil Institute](https://www.kcl.ac.uk/kbi/about)
+ - [King's Russia Institute](https://www.kcl.ac.uk/kri/about)
 
 **School of Advanced Study**
 
- - [Commonwealth Opinion](https://commonwealth-opinion.blogs.sas.ac.uk/), Institute of Commonwealth Studies
- - [Latin American and Caribbean Diaries](https://latinamericandiaries.blogs.sas.ac.uk/), Centre for Latin American and Caribbean Studies
+ - [Institute of Commonwealth Studies](https://commonwealth.sas.ac.uk)
+ - [Centre for Latin American and Caribbean Studies (CLACS)](https://ilcs.sas.ac.uk/research-centres/centre-latin-american-caribbean-studies-clacs)
 
 ## Weekly syllabus
 
