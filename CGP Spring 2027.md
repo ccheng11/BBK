@@ -275,11 +275,15 @@ This week, we ask why rapid economic growth has not brought democracy to China, 
 
  - Seymour Martin Lipset. 1959. "[Some Social Requisites of Democracy: Economic Development and Political Legitimacy](https://doi.org/10.2307/1951731)." *American Political Science Review* 53 (1): 69-105.
 
+ - Douglass C. North and Barry R. Weingast. 1989. "[Constitutions and Commitment: The Evolution of Institutions Governing Public Choice in Seventeenth-Century England](https://doi.org/10.1017/S0022050700009451)." *Journal of Economic History* 49 (4): 803-32.
+
  - Carles Boix. 2003. *Democracy and Redistribution*. Cambridge: Cambridge University Press.
 
  - Daron Acemoglu and James A. Robinson. 2006. *Economic Origins of Dictatorship and Democracy*. Cambridge: Cambridge University Press.
 
  - Ben W. Ansell and David J. Samuels. 2014. *Inequality and Democratization: An Elite-Competition Approach*. Cambridge: Cambridge University Press.
+
+  - Daniel Treisman. 2020. "[Democracy by Mistake: How the Errors of Autocrats Trigger Transitions to Freer Government](https://doi.org/10.1017/S0003055420000180)." *American Political Science Review* 114 (3): 792-810.
 
 ## Week 5. Comparative authoritarianism
 
@@ -357,6 +361,14 @@ We ask whether democracy is in global decline and how we would know. Students le
 
  - Nic Cheeseman, Marie-Eve Desrosiers and Edem E. Selormey. 2026. "[Rethinking Pathways of Autocratisation and Democratic Resilience in Comparative Perspective](https://doi.org/10.1017/gov.2026.10050)." *Government and Opposition* 61: e29.
 
+### Data and resources
+
+ - [Constitute](https://www.constituteproject.org/)
+
+ - [Comparative Constitutions Project](https://comparativeconstitutionsproject.org/)
+
+ - [Varieties of Democracy (V-Dem)](https://www.v-dem.net/), V-Dem Institute, University of Gothenburg
+
 ## Week 7. Executive structures
 
 ### Foundation
@@ -383,11 +395,13 @@ We will critically discuss the sources of presidential power in the United State
 
 ### Data and resources
 
- - [Constitute](https://www.constituteproject.org/)
+ - [Archigos](https://www.rochester.edu/college/faculty/hgoemans/data.htm), Hein Goemans, Kristian Skrede Gleditsch and Giacomo Chiozza
 
- - [Comparative Constitutions Project](https://comparativeconstitutionsproject.org/)
+ - [Global Leadership Project](https://globalleadershipproject.net/), John Gerring et al.
 
  - [The American Presidency Project](https://www.presidency.ucsb.edu/), UC Santa Barbara
+
+ - [WhoGov](https://politicscentre.nuffield.ox.ac.uk/whogov-dataset/), Jacob Nyrup and Stuart Bramwell
 
 ## Week 8. Electoral systems, political parties and voting
 
@@ -466,6 +480,12 @@ We examine how European democracies manage religious, ethnic and national divisi
  - Rafaela M. Dancygier. 2017. *Dilemmas of Inclusion: Muslims in European Politics*. Princeton, NJ: Princeton University Press.
 
  - Catherine Boone. 2024. [*Inequality and Political Cleavage in Africa: Regionalism by Design*](https://www.cambridge.org/core/books/inequality-and-political-cleavage-in-africa/F224A9681A591EDF6C4FA11199B5A972). Cambridge: Cambridge University Press.
+
+### Data and resources
+
+ - [All Minorities at Risk (AMAR)](https://jkbirnir.github.io/AMAR/), Jóhanna K. Birnir et al., University of Maryland
+ 
+ - [Ethnic Power Relations (EPR)](https://icr.ethz.ch/data/epr/), International Conflict Research, ETH Zurich
 
 ## Week 10. In-class final exam or mock constitutional design
 
