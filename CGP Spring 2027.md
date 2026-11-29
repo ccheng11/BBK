@@ -207,6 +207,8 @@ We will examine the notion of the "resource curse" to learn why and how oil weal
 
  - Michael L. Ross. 2008. "[Oil, Islam, and Women](https://doi.org/10.1017/S0003055408080040)." *American Political Science Review* 102 (1): 107-23.
 
+ - Anar K. Ahmadov. 2014. "[Oil, Democracy, and Context: A Meta-Analysis](https://doi.org/10.1177/0010414013495358)." *Comparative Political Studies* 47 (9): 1238-67.
+
 ### Data and resources
 
  - [World Development Indicators](https://databank.worldbank.org/source/world-development-indicators), World Bank
