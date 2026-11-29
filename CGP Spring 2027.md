@@ -18,7 +18,7 @@ The module is your gateway to upper-level modules in politics and international 
 
 ## Class meetings
 
-Classes run every Tuesday in **Term 2 (Spring)**. We will meet in person, and attendance is compulsory. Students will choose whether to enroll in the afternoon or the evening session. Each session will begin with a 1.5-2-hour lecture, followed by seminars led by the lecturer and the TA respectively.
+Classes run every Tuesday in **Term 2 (Spring)**. We will meet in person, and attendance is compulsory. Students will choose whether to enroll in the afternoon or the evening session. Each session will begin with a 1.5-2-hour lecture, followed by seminars (about an hour) led by the lecturer and the TA respectively.
 
  - Afternoon session (2-5pm)
     - Lecture: BCB 206
