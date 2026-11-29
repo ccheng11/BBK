@@ -484,9 +484,11 @@ We examine how European democracies manage religious, ethnic and national divisi
 ### Data and resources
 
  - [All Minorities at Risk (AMAR)](https://jkbirnir.github.io/AMAR/), Jóhanna K. Birnir et al., University of Maryland
- 
+
  - [Ethnic Power Relations (EPR)](https://icr.ethz.ch/data/epr/), International Conflict Research, ETH Zurich
 
 ## Week 10. In-class final exam or mock constitutional design
 
-This week is reserved for either the in-person final exam (3 hours) or a mock constitutional design.
+This week is reserved for either the in-person final exam (3 hours) or the mock constitutional design, and we will confirm soon.
+
+In the mock constitutional design, you will be given a set of hypothetical political, social and economic conditions for a country and work with your classmates to draft a coherent constitution for it, drawing on everything we have covered during the term. This exercise also forms the basis of your second learning journal. Further details will be provided in due course.
