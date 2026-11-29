@@ -140,10 +140,10 @@ The table below summarizes each week's topic, seminar, country or regional focus
 | 3 | Corruption, conflict and history | Democracy and development in Africa | Sub-Saharan Africa | History and politics |
 | 4 | Economic development and regime change | Market reform and the lack of democratic transition in China | China | Single-country study and comparative politics |
 | 5 | Comparative authoritarianism | Famines and dictatorships | Cross-national | Hypothesis testing |
-| 6 | Two visions of democracy and democratic backsliding | Introducing the Varieties of Democracy (V-Dem) project | Cross-national | Measurement |
-| 7 | Executive structures | How powerful are US presidents? | United States | Triangulating evidence |
+| 6 | Two visions of democracy and democratic backsliding | Introducing the Varieties of Democracy (V-Dem) project | Cross-national | Measurement and index building |
+| 7 | Executive structures | How powerful are US presidents? | United States | Survey research |
 | 8 | Electoral systems, political parties and voting | Elections and candidate quality in India | India | Field experiments |
-| 9 | Federalism, bicameralism and plural societies | Democracy in European plural societies | Europe | Empirical studies of institutions |
+| 9 | Federalism, bicameralism and plural societies | Democracy in European plural societies | Europe | Analytical narratives |
 | 10 | In-class final exam or mock constitutional design | Mock constitutional design | Cross-national | Institutional design |
 
 <!-- 
