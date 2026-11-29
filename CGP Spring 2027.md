@@ -74,6 +74,8 @@ More specifically, each week's readings are organized into three types. Each typ
 
  - Arend Lijphart. 2012. ***Patterns of Democracy: Government Forms and Performance in Thirty-Six Countries***. 2nd ed. New Haven, CT: Yale University Press.
 
+ - Sheri Berman. 2019. *Democracy and Dictatorship in Europe*. New York: Oxford University Press.
+
  - Steven Levitsky and Daniel Ziblatt. 2019. ***How Democracies Die: What History Reveals about Our Future***. London: Penguin.
 
 ## Additional resources
@@ -339,8 +341,8 @@ We ask whether democracy is in global decline and how we would know. Students le
 
 ### Further readings
 
- - Sheri Berman. 2019. *Democracy and Dictatorship in Europe: From the Ancien Régime to the Present Day*. New York: Oxford University Press.
-
+ - Sheri Berman. 1997. "[Civil Society and the Collapse of the Weimar Republic](https://doi.org/10.1353/wp.1997.0008)." *World Politics* 49 (3): 401-29.
+ 
  - Andrew T. Little and Anne Meng. 2024. "[Measuring Democratic Backsliding](https://doi.org/10.1017/S104909652300063X)." *PS: Political Science & Politics* 57 (2): 149-61.
 
  - Larry M. Bartels. 2024. "[The Populist Phantom: Threats to Democracy Start at the Top](https://www.foreignaffairs.com/united-states/populist-phantom-threat-democracy-bartels)." *Foreign Affairs* 103 (6).
