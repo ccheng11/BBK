@@ -34,9 +34,9 @@ Each seminar uses small-group discussion to help you consolidate what you have l
 
 ## Assessment
 
- - Learning journal I (20%): Use concepts from any week of the module to explain one of the events covered in *The Economist*'s "The World This Year" (2026), to be published in mid-December 2026. Questions TBD.
+ - Learning journal I (20%): Use one or more concepts from any week of the module to explain one of the events covered in *The Economist*'s "The World This Year" (2026), to be published in mid-December 2026. Questions TBD.
 
- - Learning journal II (20%): A reflection on the mock constitutional design. Questions TBD.
+ - Learning journal II (20%): Critical reflection on the mock constitutional design. In the mock design, students will be provided with a set of hypothetical political, social and economic conditions for a country and draft a coherent constitution for it. Students are responsible for justifying their proposal based on the discussion throughout the term. Questions TBD.
 
  - In-person exam (60%): 3 hours, in class (date TBD). Questions TBD.
 
@@ -135,15 +135,15 @@ More specifically, each week's readings are organized into three types. Each typ
 
 The table below summarizes each week's topic, seminar, country or regional focus, and the main analytical skill students will practice.
 
-| Week | Topic | Seminar | Case | Skills |
+| Week | Topic | Seminar | Focus | Skills |
 |---|---|---|---|---|
 | 1 | Introduction and welcome: Why and how we compare | The autocratic turn of US democracy (or not) | United States | Analysis vs commentary |
-| 2 | Geography, natural resources and the environment | How oil shapes politics | Cross-national; Iran | Quantitative research |
+| 2 | Geography, natural resources and the environment | How oil shapes politics | Cross-national; Iran | Reading quantitative research |
 | 3 | Corruption, conflict and history | Democracy and development in Africa | Sub-Saharan Africa | History and politics |
 | 4 | Economic development and regime change | Market reform and the lack of democratic transition in China | China | Single-country study and theory-building |
 | 5 | Comparative authoritarianism | Famines and dictatorships | Cross-national | Hypothesis testing |
 | 6 | Two visions of democracy and democratic backsliding | Introducing the Varieties of Democracy (V-Dem) project | Cross-national | Measurement and index building |
-| 7 | Executive structures | How powerful are US presidents? | United States | Survey research |
+| 7 | Executive structures | How powerful are US presidents? | United States | Triangulating evidence |
 | 8 | Electoral systems, political parties and voting | Elections and candidate quality in India | India | Field experiments |
 | 9 | Federalism, bicameralism and plural societies | Democracy in European plural societies | Europe | Analytical narratives |
 | 10 | In-class final exam or mock constitutional design | Mock constitutional design | Cross-national | Institutional design |
@@ -182,6 +182,8 @@ This week, we use a popular and much-debated idea, the autocratization of the Un
  - Barbara Geddes. 2003. *Paradigms and Sand Castles: Theory Building and Research Design in Comparative Politics*. Ann Arbor: University of Michigan Press. **Chapter 3: "How the Cases You Choose Affect the Answers You Get: Selection Bias and Related Issues."**
 
  - Dimiter Toshkov. 2027. *Research Design in Political Science*. 2nd ed. London: Bloomsbury Academic. **Chapter 9: "Comparative Designs."**
+
+ - Jordan Gans-Morse, Daniel W. Gingerich and Thomas B. Pepinsky. 2026. "[Comparative Politics and the New Area Studies](https://doi.org/10.1017/S153759272610632X)." *Perspectives on Politics*. Published online November 4, 2026.
 
 ## Week 2. Geography, natural resources and the environment
 
@@ -228,6 +230,8 @@ We explore how colonial legacies, especially the borders European powers drew, s
  - [Core] Tim Hyde. 2016. "[Are Colonial-Era Borders Drawn by Europeans Holding Africa Back?](https://www.aeaweb.org/research/are-colonial-era-borders-holding-africa-back)" *AEA Research Highlights*, July 13.
 
  - [Core] Steve Bloomfield. 2025. "[Winners in the Fight for Africa's Democracies Are Getting Hard to Find](https://observer.co.uk/news/international/article/winners-in-the-fight-for-africas-democracies-are-getting-hard-to-find)." *The Observer*, April 30.
+
+ - Jeffrey Herbst. 2014. *[States and Power in Africa: Comparative Lessons in Authority and Control](https://press.princeton.edu/node/61046)*. 2nd ed. Princeton, NJ: Princeton University Press. **Introduction.**
 
 ### Further readings
 
@@ -344,7 +348,7 @@ We ask whether democracy is in global decline and how we would know. Students le
 ### Further readings
 
  - Sheri Berman. 1997. "[Civil Society and the Collapse of the Weimar Republic](https://doi.org/10.1353/wp.1997.0008)." *World Politics* 49 (3): 401-29.
- 
+
  - Andrew T. Little and Anne Meng. 2024. "[Measuring Democratic Backsliding](https://doi.org/10.1017/S104909652300063X)." *PS: Political Science & Politics* 57 (2): 149-61.
 
  - Larry M. Bartels. 2024. "[The Populist Phantom: Threats to Democracy Start at the Top](https://www.foreignaffairs.com/united-states/populist-phantom-threat-democracy-bartels)." *Foreign Affairs* 103 (6).
@@ -463,4 +467,4 @@ We examine how European democracies manage religious, ethnic and national divisi
 
 ## Week 10. In-class final exam or mock constitutional design
 
-This week is reserved for the in-person final exam (3 hours) or a mock constitutional design.
+This week is reserved for either the in-person final exam (3 hours) or a mock constitutional design.
