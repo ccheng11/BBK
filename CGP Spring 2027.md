@@ -96,7 +96,7 @@ More specifically, each week's readings are organized into three types. Each typ
  - [The Conversation UK](https://theconversation.com/uk): academics write on current affairs for a general audience
  - [VoxDev](https://voxdev.org/): research summaries on development economics and political economy
 
-## Area studies centres across the University of London
+### Area studies centres across the University of London
 
 **LSE**
 
