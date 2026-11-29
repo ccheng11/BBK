@@ -40,7 +40,7 @@ Each seminar uses small-group discussion to help you consolidate what you have l
 
  - In-person exam (60%): 3 hours, in class (date TBD). Questions TBD.
 
-## Readings and additional references
+## Readings
 
 This module does not follow a single textbook. Required readings include selected chapters from different books, research articles, news reports and other sources, as set out in the weekly schedule (see below). You are encouraged to consult any of the books listed here as additional references and to read them in full.
 
