@@ -205,6 +205,8 @@ We will examine the notion of the "resource curse" to learn why and how oil weal
 
  - [World Development Indicators](https://databank.worldbank.org/source/world-development-indicators), World Bank
 
+ - [Our World in Data](https://ourworldindata.org/)
+
  - [Penn World Table](https://www.rug.nl/ggdc/productivity/pwt/)
 
 ## Week 3. Corruption, conflict and history
