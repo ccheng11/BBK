@@ -1,6 +1,4 @@
-# Assessment: Comparative Government and Politics (Spring 2027)
-
-## Overview
+# Politics and Intl Relations Assessment Guide
 
 Students are required to submit their coursework electronically via the Turnitin link in the Assessment tab on Moodle on (or before) the submission deadline. Please check well before the deadline that you can see and access the link. If you have any access issues, or run into a problem while submitting, contact the module convenor and the admin team (by raising an [**Ask**](https://www.bbk.ac.uk/ask) query via My Birkbeck) as soon as possible, even if the deadline falls outside normal opening hours.
 

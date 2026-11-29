@@ -34,11 +34,29 @@ Each seminar uses small-group discussion to help you consolidate what you have l
 
 ## Assessment
 
- - Learning journal I (20%): Use one or more concepts from any week of the module to explain one of the events covered in *The Economist*'s "The World This Year" (2026), to be published in mid-December 2026. Questions TBD.
+All deadlines are TBD.
 
- - Learning journal II (20%): Critical reflection on the mock constitutional design. In the mock design, students will be provided with a set of hypothetical political, social and economic conditions for a country and draft a coherent constitution for it. Students are responsible for justifying their proposal based on the discussion throughout the term. Questions TBD.
+### Learning journal I (20%)
 
- - In-person exam (60%): 3 hours, in class (date TBD). Questions TBD.
+You will complete a learning journal of no more than 1,000 words. This is an absolute limit. Choose ONE political event covered in The Economist's "**The World This Year**" (2026), to be published in mid-/late-December 2026, and use one or more concepts from any week of the module to explain it. Further guidance and the specific questions will be provided in due course.
+
+Your journal should go beyond describing the event. Show that you can apply the tools of comparative politics to offer a clear, well-evidenced explanation, drawing on the readings and on our discussions in class. You should also reflect on how the module has shaped your understanding of the event, for example by showing how a concept or seminar discussion led you to see it differently.
+
+## Learning journal II (20%)
+
+You will complete a learning journal of no more than 1,000 words, based on a mock constitutional design. This is an absolute limit. You will be given a set of hypothetical political, social and economic conditions for a country and asked to propose a coherent constitution for it. How you complete the exercise depends on how we use Week 10, which we will confirm closer to the time. Further guidance and the specific questions will be provided in due course.
+
+ - If Week 10 is the mock constitutional design: you will work with your classmates in groups to draft the constitution in class, and then write your journal individually, reflecting critically on your group's proposal. If you cannot attend Week 10, you will complete the design exercise on your own and write your journal on your own proposal.
+
+ - If Week 10 is the final exam: there will be no group exercise in class. Your journal will be the exercise itself, in which you draft and justify your own constitutional proposal for the hypothetical country.
+
+In either case, your journal should justify the key choices in your proposal, such as the type of executive, the electoral system and any power-sharing or federal arrangements, by drawing on the concepts, readings and discussions from throughout the term. You should also reflect on the trade-offs involved and, if you took part in the group exercise, on how discussions with your classmates shaped your choices. Although the mock design may be a group exercise, your learning journal must be your own individual work.
+
+## In-person exams (60%)
+
+The module concludes with a 3-hour in-person exam. The date will be confirmed in due course; if the exam takes place in Week 10, it will be held during class time. The exam covers material from across the whole module, including the lectures, the readings and our seminar discussions. Further guidance, including the format of the exam and the number of questions you will need to answer, will be provided in due course.
+
+The exam will test your ability to use the concepts and theories of comparative politics to answer analytical questions, not simply to recall facts. Strong answers will set out a clear argument, compare competing explanations and support their claims with evidence from the readings and from specific countries and cases. As part of your preparation, you should review the lectures, our seminar discussions and the Core readings from each week.
 
 ## Readings
 
