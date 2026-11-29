@@ -153,7 +153,7 @@ More specifically, each week's readings are organized into three types. Each typ
 
 The table below summarizes each week's topic, seminar, country or regional focus, and the main analytical skill students will practice.
 
-| Week | Topic | Seminar | Focus | Skills |
+| Week | Topic | Seminar | Case | Skills |
 |---|---|---|---|---|
 | 1 | Introduction and welcome: Why and how we compare | The autocratic turn of US democracy (or not) | United States | Analysis vs commentary |
 | 2 | Geography, natural resources and the environment | How oil shapes politics | Cross-national; Iran | Reading quantitative research |
