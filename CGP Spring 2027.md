@@ -42,7 +42,7 @@ You will complete a learning journal of no more than 1,000 words. This is an abs
 
 Your journal should go beyond describing the event. Show that you can apply the tools of comparative politics to offer a clear, well-evidenced explanation, drawing on the readings and on our discussions in class. You should also reflect on how the module has shaped your understanding of the event, for example by showing how a concept or seminar discussion led you to see it differently.
 
-## Learning journal II (20%)
+### Learning journal II (20%)
 
 You will complete a learning journal of no more than 1,000 words, based on a mock constitutional design. This is an absolute limit. You will be given a set of hypothetical political, social and economic conditions for a country and asked to propose a coherent constitution for it. How you complete the exercise depends on how we use Week 10, which we will confirm closer to the time. Further guidance and the specific questions will be provided in due course.
 
@@ -52,7 +52,7 @@ You will complete a learning journal of no more than 1,000 words, based on a moc
 
 In either case, your journal should justify the key choices in your proposal, such as the type of executive, the electoral system and any power-sharing or federal arrangements, by drawing on the concepts, readings and discussions from throughout the term. You should also reflect on the trade-offs involved and, if you took part in the group exercise, on how discussions with your classmates shaped your choices. Although the mock design may be a group exercise, your learning journal must be your own individual work.
 
-## In-person exams (60%)
+### In-person exams (60%)
 
 The module concludes with a 3-hour in-person exam. The date will be confirmed in due course; if the exam takes place in Week 10, it will be held during class time. The exam covers material from across the whole module, including the lectures, the readings and our seminar discussions. Further guidance, including the format of the exam and the number of questions you will need to answer, will be provided in due course.
 
@@ -161,7 +161,7 @@ The table below summarizes each week's topic, seminar, country or regional focus
 | 4 | Economic development and regime change | Market reform and the lack of democratic transition in China | China | Single-country study and theory-building |
 | 5 | Comparative authoritarianism | Famines and dictatorships | Cross-national | Hypothesis testing |
 | 6 | Two visions of democracy and democratic backsliding | Introducing the Varieties of Democracy (V-Dem) project | Cross-national | Measurement and index building |
-| 7 | Executive structures | How powerful are US presidents? | United States | Triangulating evidence |
+| 7 | Executive structures | How powerful are US presidents? | United States | Surveys |
 | 8 | Electoral systems, political parties and voting | Elections and candidate quality in India | India | Field experiments |
 | 9 | Federalism, bicameralism and plural societies | Democracy in European plural societies | Europe | Analytical narratives |
 | 10 | In-class final exam or mock constitutional design | Mock constitutional design | Cross-national | Institutional design |
