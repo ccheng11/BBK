@@ -164,7 +164,7 @@ The table below summarizes each week's topic, seminar, country or regional focus
 | 7 | Executive structures | How powerful are US presidents? | United States | Surveys |
 | 8 | Electoral systems, political parties and voting | Elections and candidate quality in India | India | Field experiments |
 | 9 | Federalism, bicameralism and plural societies | Democracy in European plural societies | Europe | Analytical narratives |
-| 10 | In-class final exam or mock constitutional design | Mock constitutional design | Cross-national | Institutional design |
+| 10 | TBD | Mock constitutional design | Cross-national | Institutional design |
 
 <!-- 
  - Week 1. Introduction and welcome: Why and how we compare
