@@ -489,7 +489,9 @@ We examine how European democracies manage religious, ethnic and national divisi
 
 ### Further readings
 
- - Ian Lustick. 1979. "[Stability in Deeply Divided Societies: Consociationalism versus Control](https://doi.org/10.2307/2009992)." *World Politics* 31 (3): 325-44.
+ <!-- - Ian Lustick. 1979. "[Stability in Deeply Divided Societies: Consociationalism versus Control](https://doi.org/10.2307/2009992)." *World Politics* 31 (3): 325-44. -->
+
+ - Alfred Stepan. 1999. "[**Federalism and Democracy: Beyond the US Model**](https://www.journalofdemocracy.org/articles/federalism-and-democracy-beyond-the-u-s-model/)." *Journal of Democracy* 10 (4): 19-34.
 
  - Mala Htun. 2004. "[Is Gender like Ethnicity? The Political Representation of Identity Groups](https://doi.org/10.1017/S1537592704040241)." *Perspectives on Politics* 2 (3): 439-58.
 
