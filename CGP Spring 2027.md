@@ -189,9 +189,9 @@ The table below summarizes each week's topic, seminar, country or regional focus
 
 ### Foundation
 
- - [Core] David J. Samuels. 2021. *Comparative Politics*. Updated 2nd ed. Hoboken, NJ: Pearson. **Read Chapter 1: "Doing Comparative Politics."**
+ - [Core] David J. Samuels. 2021. [*Comparative Politics*](https://www.pearson.com/subject-catalog/p/comparative-politics-updated-edition/P200000003052/9780135709894). Updated 2nd ed. Hoboken, NJ: Pearson. **Read Chapter 1: "Doing Comparative Politics."**
 
- - William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. *Foundations of Comparative Politics*. 2nd ed. Thousand Oaks, CA: CQ Press. **Chapter 2: "What Is Science?"**
+ - William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. [*Foundations of Comparative Politics*](https://blackwells.co.uk/bookshop/product/Foundations-of-Comparative-Politics-by-William-Roberts-Clark-Matt-Golder-Sona-Nadenichek-Golder/9781071895313). 2nd ed. Thousand Oaks, CA: CQ Press. **Chapter 2: "What Is Science?"**
 
 ### Seminar: The autocratic turn of US democracy (or not)
 
@@ -221,7 +221,7 @@ We will examine the notion of the "resource curse" to learn why and how oil weal
 
  - [Core] *The Economist*. 2005. "[The Paradox of Plenty](https://www.economist.com/special-report/2005/12/20/the-paradox-of-plenty)." December 20.
 
- - [Core] Paasha Mahdavi. 2015. "[How to Get Reelected If You Are an Iranian MP](https://goodauthority.org/news/how-to-get-reelected-if-you-are-an-iranian-mp/)." *Good Authority*, August 13.
+ - [Core] Paasha Mahdavi. 2015. "[How to Get Reelected If You Are an Iranian MP](https://goodauthority.org/news/how-to-get-reelected-if-you-are-an-iranian-mp/)." *Monkey Cage*, *The Washington Post*, August 13.
 
 ### Further readings
 
@@ -247,7 +247,7 @@ We will examine the notion of the "resource curse" to learn why and how oil weal
 
  - [Core] David N. Weil and Quamrul H. Ashraf. 2024. *Economic Growth*. 4th ed. London: Routledge. **Read Chapter 12: "Government."**
 
- - David J. Samuels. 2021. *Comparative Politics*. Updated 2nd ed. Hoboken, NJ: Pearson. **Chapter 11: "Political Economy of Development."**
+ - David J. Samuels. 2021. [*Comparative Politics*](https://www.pearson.com/subject-catalog/p/comparative-politics-updated-edition/P200000003052/9780135709894). Updated 2nd ed. Hoboken, NJ: Pearson. **Chapter 11: "Political Economy of Development."**
 
 ### Seminar: Democracy and development in Africa
 
@@ -257,7 +257,7 @@ We explore how colonial legacies, especially the borders European powers drew, s
 
  - [Core] Steve Bloomfield. 2025. "[Winners in the Fight for Africa's Democracies Are Getting Hard to Find](https://observer.co.uk/news/international/article/winners-in-the-fight-for-africas-democracies-are-getting-hard-to-find)." *The Observer*, April 30.
 
- - Jeffrey Herbst. 2014. *[States and Power in Africa: Comparative Lessons in Authority and Control](https://press.princeton.edu/node/61046)*. 2nd ed. Princeton, NJ: Princeton University Press. **Introduction.**
+ - Jeffrey Herbst. 2014. [*States and Power in Africa: Comparative Lessons in Authority and Control*](https://press.princeton.edu/node/61046). 2nd ed. Princeton, NJ: Princeton University Press. **Introduction.**
 
 ### Further readings
 
@@ -267,7 +267,7 @@ We explore how colonial legacies, especially the borders European powers drew, s
 
  - William Easterly. 2001. [*The Elusive Quest for Growth*](https://mitpress.mit.edu/9780262050654/the-elusive-quest-for-growth/). Cambridge, MA: MIT Press. **Chapter 12: "Corruption and Growth."**
 
- - Lachlan McNamee. 2023. *[Settling for Less: Why States Colonize and Why They Stop](https://press.princeton.edu/books/hardcover/9780691237800/settling-for-less)*. Princeton, NJ: Princeton University Press.
+ - Lachlan McNamee. 2023. [*Settling for Less: Why States Colonize and Why They Stop*](https://press.princeton.edu/books/hardcover/9780691237800/settling-for-less). Princeton, NJ: Princeton University Press.
 
  <!-- - Bo Rothstein and Jan Teorell. 2008. "What Is Quality of Government? A Theory of Impartial Government Institutions." *Governance* 21 (2): 165-90. -->
 
@@ -283,17 +283,17 @@ We explore how colonial legacies, especially the borders European powers drew, s
 
 ### Foundation
 
- - [Core] David J. Samuels. 2021. *Comparative Politics*. Updated 2nd ed. Hoboken, NJ: Pearson. **Read Chapter 5: "Regime Change."**
+ - [Core] David J. Samuels. 2021. [*Comparative Politics*](https://www.pearson.com/subject-catalog/p/comparative-politics-updated-edition/P200000003052/9780135709894). Updated 2nd ed. Hoboken, NJ: Pearson. **Read Chapter 5: "Regime Change."**
 
  - Daniel Treisman. 2020. "[Economic Development and Democracy: Predispositions and Triggers](https://doi.org/10.1146/annurev-polisci-050718-043546)." *Annual Review of Political Science* 23: 241-57.
 
- - William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. *Foundations of Comparative Politics*. 2nd ed. Thousand Oaks, CA: CQ Press. **Chapter 5: "The Economic Determinants of Democracy and Dictatorship."**
+ - William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. [*Foundations of Comparative Politics*](https://blackwells.co.uk/bookshop/product/Foundations-of-Comparative-Politics-by-William-Roberts-Clark-Matt-Golder-Sona-Nadenichek-Golder/9781071895313). 2nd ed. Thousand Oaks, CA: CQ Press. **Chapter 5: "The Economic Determinants of Democracy and Dictatorship."**
 
 ### Seminar: Market reform and the lack of democratic transition in China
 
 This week, we ask why rapid economic growth has not brought democracy to China, and illustrate how a single "deviant" case can be used to challenge and extend an influential theory.
 
- - [Core] Mary E. Gallagher. 2002. "[“Reform and Openness”: Why China's Economic Reforms Have Delayed Democracy](https://doi.org/10.1353/wp.2002.0009)." *World Politics* 54 (3): 338-72. **Read pp. 338-46.**
+ - [Core] Mary E. Gallagher. 2002. "['Reform and Openness': Why China's Economic Reforms Have Delayed Democracy](https://doi.org/10.1353/wp.2002.0009)." *World Politics* 54 (3): 338-72. **Read pp. 338-46.**
 
  - Bruce Bueno de Mesquita and George W. Downs. 2005. "[Development and Democracy](https://www.jstor.org/stable/25054153)." *Foreign Affairs* 84 (5): 77-86.
 
@@ -303,7 +303,7 @@ This week, we ask why rapid economic growth has not brought democracy to China, 
 
  - Douglass C. North and Barry R. Weingast. 1989. "[Constitutions and Commitment: The Evolution of Institutions Governing Public Choice in Seventeenth-Century England](https://doi.org/10.1017/S0022050700009451)." *Journal of Economic History* 49 (4): 803-32.
 
- - Adam Przeworski. 1991. *[**Democracy and the Market: Political and Economic Reforms in Eastern Europe and Latin America**](https://www.cambridge.org/core/books/democracy-and-the-market/8BB2B73D2DBB302B681B61D622F9B4BB)*. Cambridge: Cambridge University Press. **Chapters 1-2.**
+ - Adam Przeworski. 1991. [*Democracy and the Market: Political and Economic Reforms in Eastern Europe and Latin America*](https://www.cambridge.org/core/books/democracy-and-the-market/8BB2B73D2DBB302B681B61D622F9B4BB). Cambridge: Cambridge University Press. **Chapters 1-2.**
 
  - Carles Boix. 2003. *Democracy and Redistribution*. Cambridge: Cambridge University Press.
 
@@ -317,13 +317,13 @@ This week, we ask why rapid economic growth has not brought democracy to China, 
 
 ### Foundation
 
- - [Core] David J. Samuels. 2021. *Comparative Politics*. Updated 2nd ed. Hoboken, NJ: Pearson. **Read Chapter 4: "Non-Democratic Political Regimes."**
+ - [Core] David J. Samuels. 2021. [*Comparative Politics*](https://www.pearson.com/subject-catalog/p/comparative-politics-updated-edition/P200000003052/9780135709894). Updated 2nd ed. Hoboken, NJ: Pearson. **Read Chapter 4: "Non-Democratic Political Regimes."**
 
  - Andrea Kendall-Taylor and Erica Frantz. 2015. "[How Democratic Institutions Are Making Dictatorships More Durable](https://goodauthority.org/?p=66088)." *Monkey Cage*, *The Washington Post*, March 19.
 
  - Bruce Bueno de Mesquita and Alastair Smith. 2011. *The Dictator's Handbook: Why Bad Behavior Is Almost Always Good Politics*. New York: PublicAffairs. **Chapter 1.**
 
- - William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. *Foundations of Comparative Politics*. 2nd ed. Thousand Oaks, CA: CQ Press. **Chapter 8: "Varieties of Dictatorship."**
+ - William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. [*Foundations of Comparative Politics*](https://blackwells.co.uk/bookshop/product/Foundations-of-Comparative-Politics-by-William-Roberts-Clark-Matt-Golder-Sona-Nadenichek-Golder/9781071895313). 2nd ed. Thousand Oaks, CA: CQ Press. **Chapter 8: "Varieties of Dictatorship."**
 
 ### Seminar: Dictators and famines
 
@@ -363,9 +363,9 @@ We assess Amartya Sen's claim that famines do not occur in functioning democraci
 
  - Alexis de Tocqueville. [1835-40] 2000. *Democracy in America*. Trans. and ed. Harvey C. Mansfield and Delba Winthrop. Chicago: University of Chicago Press. **Volume 1, Part 2, Chapter 7.**
 
- - Arend Lijphart. 2012. *Patterns of Democracy: Government Forms and Performance in Thirty-Six Countries*. 2nd ed. New Haven, CT: Yale University Press. **Chapter 1.**
+ - Arend Lijphart. 2012. [*Patterns of Democracy: Government Forms and Performance in Thirty-Six Countries*](https://doi.org/10.12987/9780300189124). 2nd ed. New Haven, CT: Yale University Press. **Chapter 1.**
 
- - Anna Lührmann and Staffan I. Lindberg. 2019. "[A Third Wave of Autocratization Is Here: What Is New about It?](https://doi.org/10.1080/13510347.2019.1582029)" *Democratization* 26 (7): 1095-113.
+ - Anna Lührmann and Staffan I. Lindberg. 2019. "[A Third Wave of Autocratization Is Here: What Is New about It?](https://doi.org/10.1080/13510347.2019.1582029)" *Democratization* 26 (7): 1095-1113.
 
  - David J. Samuels. 2021. [*Comparative Politics*](https://www.pearson.com/subject-catalog/p/comparative-politics-updated-edition/P200000003052/9780135709894). Updated 2nd ed. Hoboken, NJ: Pearson. **Chapter 3: "Democratic Political Regimes."**
 
@@ -381,7 +381,7 @@ We ask whether democracy is in global decline and how we would know. Students le
 
 ### Further readings
 
- - Robert A. Dahl. 1971. *[**Polyarchy: Participation and Opposition**](https://yalebooks.yale.edu/9780300015652/polyarchy)*. New Haven, CT: Yale University Press. **Chapter 1: "Democratization and Public Opposition."**
+ - Robert A. Dahl. 1971. [*Polyarchy: Participation and Opposition*](https://yalebooks.yale.edu/9780300015652/polyarchy). New Haven, CT: Yale University Press. **Chapter 1: "Democratization and Public Opposition."**
  
  - Sheri Berman. 1997. "[Civil Society and the Collapse of the Weimar Republic](https://doi.org/10.1353/wp.1997.0008)." *World Politics* 49 (3): 401-29.
 
@@ -403,7 +403,7 @@ We ask whether democracy is in global decline and how we would know. Students le
 
 ### Foundation
 
- - [Core] William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. *Foundations of Comparative Politics*. 2nd ed. Thousand Oaks, CA: CQ Press. **Read Chapter 10: "Parliamentary, Presidential, and Semi-Presidential Democracies."**
+ - [Core] William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. [*Foundations of Comparative Politics*](https://blackwells.co.uk/bookshop/product/Foundations-of-Comparative-Politics-by-William-Roberts-Clark-Matt-Golder-Sona-Nadenichek-Golder/9781071895313). 2nd ed. Thousand Oaks, CA: CQ Press. **Read Chapter 10: "Parliamentary, Presidential, and Semi-Presidential Democracies."**
 
  - James Madison. 1788. "[Federalist No. 51: The Structure of the Government Must Furnish the Proper Checks and Balances Between the Different Departments](https://guides.loc.gov/federalist-papers/text-51-60)." In *The Federalist Papers*, by Alexander Hamilton, James Madison and John Jay.
 
@@ -481,7 +481,7 @@ We ask why voters elect candidates with criminal records, and what determines wh
 
 ### Foundation
 
- - [Core] William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. *Foundations of Comparative Politics*. 2nd ed. Thousand Oaks, CA: CQ Press. **Read Chapter 13: "Institutional Veto Players."**
+ - [Core] William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. [*Foundations of Comparative Politics*](https://blackwells.co.uk/bookshop/product/Foundations-of-Comparative-Politics-by-William-Roberts-Clark-Matt-Golder-Sona-Nadenichek-Golder/9781071895313). 2nd ed. Thousand Oaks, CA: CQ Press. **Read Chapter 13: "Institutional Veto Players."**
 
  - Arend Lijphart. 2012. [*Patterns of Democracy: Government Forms and Performance in Thirty-Six Countries*](https://doi.org/10.12987/9780300189124). 2nd ed. New Haven, CT: Yale University Press. **Chapters 10-11.**
 
@@ -501,7 +501,7 @@ We examine how European democracies manage religious, ethnic and national divisi
 
  <!-- - Ian Lustick. 1979. "[Stability in Deeply Divided Societies: Consociationalism versus Control](https://doi.org/10.2307/2009992)." *World Politics* 31 (3): 325-44. -->
 
- - Alfred Stepan. 1999. "[**Federalism and Democracy: Beyond the US Model**](https://www.journalofdemocracy.org/articles/federalism-and-democracy-beyond-the-u-s-model/)." *Journal of Democracy* 10 (4): 19-34.
+ - Alfred Stepan. 1999. "[Federalism and Democracy: Beyond the US Model](https://www.journalofdemocracy.org/articles/federalism-and-democracy-beyond-the-u-s-model/)." *Journal of Democracy* 10 (4): 19-34.
 
  - Mala Htun. 2004. "[Is Gender like Ethnicity? The Political Representation of Identity Groups](https://doi.org/10.1017/S1537592704040241)." *Perspectives on Politics* 2 (3): 439-58.
 
