@@ -42,6 +42,12 @@ You will complete a learning journal of no more than 1,000 words. This is an abs
 
 Your journal should go beyond describing the event. Show that you can apply the tools of comparative politics to offer a clear, well-evidenced explanation, drawing on the readings and on our discussions in class. You should also reflect on how the module has shaped your understanding of the event, for example by showing how a concept or seminar discussion led you to see it differently.
 
+<!-- 
+ https://www.chathamhouse.org/publications/the-world-today/2025-12/world-2026?googsrc=ai-uk
+ https://www.chathamhouse.org/publications/the-world-today/2025-12/world-2026?googsrc=ai-uk
+ https://www.economist.com/the-world-this-week/2025/12/18/the-world-this-year-2025
+ -->
+
 ### Learning journal II (20%)
 
 You will complete a learning journal of no more than 1,000 words, based on a mock constitutional design. This is an absolute limit. You will be given a set of hypothetical political, social and economic conditions for a country and asked to propose a coherent constitution for it. How you complete the exercise depends on how we use Week 10, which we will confirm closer to the time. Further guidance and the specific questions will be provided in due course.
