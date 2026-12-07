@@ -297,13 +297,15 @@ This week, we ask why rapid economic growth has not brought democracy to China, 
 
  - Douglass C. North and Barry R. Weingast. 1989. "[Constitutions and Commitment: The Evolution of Institutions Governing Public Choice in Seventeenth-Century England](https://doi.org/10.1017/S0022050700009451)." *Journal of Economic History* 49 (4): 803-32.
 
+ - Adam Przeworski. 1991. *[**Democracy and the Market: Political and Economic Reforms in Eastern Europe and Latin America**](https://www.cambridge.org/core/books/democracy-and-the-market/8BB2B73D2DBB302B681B61D622F9B4BB)*. Cambridge: Cambridge University Press. **Chapters 1-2.**
+
  - Carles Boix. 2003. *Democracy and Redistribution*. Cambridge: Cambridge University Press.
 
  - Daron Acemoglu and James A. Robinson. 2006. *Economic Origins of Dictatorship and Democracy*. Cambridge: Cambridge University Press.
 
  - Ben W. Ansell and David J. Samuels. 2014. *Inequality and Democratization: An Elite-Competition Approach*. Cambridge: Cambridge University Press.
 
- - Daniel Treisman. 2020. "[Democracy by Mistake: How the Errors of Autocrats Trigger Transitions to Freer Government](https://doi.org/10.1017/S0003055420000180)." *American Political Science Review* 114 (3): 792-810.
+ <!-- - Daniel Treisman. 2020. "[Democracy by Mistake: How the Errors of Autocrats Trigger Transitions to Freer Government](https://doi.org/10.1017/S0003055420000180)." *American Political Science Review* 114 (3): 792-810. -->
 
 ## Week 5. Comparative authoritarianism
 
@@ -373,6 +375,8 @@ We ask whether democracy is in global decline and how we would know. Students le
 
 ### Further readings
 
+ - Robert A. Dahl. 1971. *[**Polyarchy: Participation and Opposition**](https://yalebooks.yale.edu/9780300015652/polyarchy)*. New Haven, CT: Yale University Press. **Chapter 1: "Democratization and Public Opposition."**
+ 
  - Sheri Berman. 1997. "[Civil Society and the Collapse of the Weimar Republic](https://doi.org/10.1353/wp.1997.0008)." *World Politics* 49 (3): 401-29.
 
  - Andrew T. Little and Anne Meng. 2024. "[Measuring Democratic Backsliding](https://doi.org/10.1017/S104909652300063X)." *PS: Political Science & Politics* 57 (2): 149-61.
