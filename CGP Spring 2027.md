@@ -8,7 +8,7 @@
 
 ## About the module
 
-https://www.bbk.ac.uk/courses/module/FFPO956S4
+[https://www.bbk.ac.uk/courses/module/FFPO956S4](https://www.bbk.ac.uk/courses/module/FFPO956S4){target="_blank"}
 
 Comparative politics is a vast field within political science that seeks to explain why countries differ in their political institutions, in the behavior of their leaders and citizens, and in their levels of economic development and public policies. This foundational module gives you the analytical tools and conceptual frameworks to understand how politics works across different cultural and socioeconomic contexts.
 
@@ -100,54 +100,54 @@ More specifically, each week's readings are organized into three types. Each typ
 
 ### Book series and research reviews
 
- - [Annual Review of Political Science](https://www.annualreviews.org/content/journals/polisci)
- - [Cambridge Studies in Comparative Politics](https://www.cambridge.org/core/series/cambridge-studies-in-comparative-politics/C2F2ED993B592AAA0F256C7C2C0AD8B3)
- - [ECPR Comparative Politics series with Oxford University Press](https://ecpr.eu/publications/bookseries/comparativepolitics.aspx)
+ - [Annual Review of Political Science](https://www.annualreviews.org/content/journals/polisci){target="_blank"}
+ - [Cambridge Studies in Comparative Politics](https://www.cambridge.org/core/series/cambridge-studies-in-comparative-politics/C2F2ED993B592AAA0F256C7C2C0AD8B3){target="_blank"}
+ - [ECPR Comparative Politics series with Oxford University Press](https://ecpr.eu/publications/bookseries/comparativepolitics.aspx){target="_blank"}
 
 ### Blogs and podcasts
 
- - [AEA Research Highlights](https://www.aeaweb.org/research): accessible summaries of research published in American Economic Association journals
- - [Broadstreet](https://broadstreet.blog/): blog featuring different works on historical political economy
- - [Good Authority](https://goodauthority.org/): political scientists write on current events; it continues the former *Monkey Cage* blog at *The Washington Post*, and hosts its archive
- - [Scope Conditions](https://podcasts.apple.com/podcast/id1532300331): Alan Jacobs and Yang-Yang Zhou interview political scientists about new research in comparative politics
- - [The Loop](https://theloop.ecpr.eu/): ECPR's blog, with short pieces on recent political science research
- - [The Conversation UK](https://theconversation.com/uk): academics write on current affairs for a general audience
- - [VoxDev](https://voxdev.org/): research summaries on development economics and political economy
+ - [AEA Research Highlights](https://www.aeaweb.org/research){target="_blank"}: accessible summaries of research published in American Economic Association journals
+ - [Broadstreet](https://broadstreet.blog/){target="_blank"}: blog featuring different works on historical political economy
+ - [Good Authority](https://goodauthority.org/){target="_blank"}: political scientists write on current events; it continues the former *Monkey Cage* blog at *The Washington Post*, and hosts its archive
+ - [Scope Conditions](https://podcasts.apple.com/podcast/id1532300331){target="_blank"}: Alan Jacobs and Yang-Yang Zhou interview political scientists about new research in comparative politics
+ - [The Loop](https://theloop.ecpr.eu/){target="_blank"}: ECPR's blog, with short pieces on recent political science research
+ - [The Conversation UK](https://theconversation.com/uk){target="_blank"}: academics write on current affairs for a general audience
+ - [VoxDev](https://voxdev.org/){target="_blank"}: research summaries on development economics and political economy
 
 ### Area studies across the University of London
 
 **LSE**
 
- - [Saw Swee Hock Southeast Asia Centre](https://www.lse.ac.uk/seac)
- - [Phelan United States Centre](https://www.lse.ac.uk/united-states)
- - [Latin America and Caribbean Centre](https://www2.lse.ac.uk/lacc/about-us)
- - [Firoz Lalji Institute for Africa](https://www.lse.ac.uk/africa)
- - [European Institute](https://www.lse.ac.uk/european-institute/about-us.aspx)
+ - [Saw Swee Hock Southeast Asia Centre](https://www.lse.ac.uk/seac){target="_blank"}
+ - [Phelan United States Centre](https://www.lse.ac.uk/united-states){target="_blank"}
+ - [Latin America and Caribbean Centre](https://www2.lse.ac.uk/lacc/about-us){target="_blank"}
+ - [Firoz Lalji Institute for Africa](https://www.lse.ac.uk/africa){target="_blank"}
+ - [European Institute](https://www.lse.ac.uk/european-institute/about-us.aspx){target="_blank"}
 
 **SOAS**
 
- - [SOAS China Institute](https://www.soas.ac.uk/china-institute/)
- - [SOAS South Asia Institute](https://www.soas.ac.uk/south-asia-institute/)
- - [SOAS Middle East Institute](https://www.soas.ac.uk/smei)
+ - [SOAS China Institute](https://www.soas.ac.uk/china-institute/){target="_blank"}
+ - [SOAS South Asia Institute](https://www.soas.ac.uk/south-asia-institute/){target="_blank"}
+ - [SOAS Middle East Institute](https://www.soas.ac.uk/smei){target="_blank"}
 
 **UCL**
 
- - [Institute of the Americas](https://www.ucl.ac.uk/social-historical-sciences/institute-americas)
- - [Centre on US Politics (CUSP)](https://www.ucl.ac.uk/social-historical-sciences/centre-us-politics)
- - [School of Slavonic and East European Studies (SSEES)](https://www.ucl.ac.uk/arts-humanities/ssees/research/research-centres-and-seminar-series), including the Centre for the Study of Central Europe and the Centre for South-East European Studies
- - [European Institute](https://www.ucl.ac.uk/european-institute/)
+ - [Institute of the Americas](https://www.ucl.ac.uk/social-historical-sciences/institute-americas){target="_blank"}
+ - [Centre on US Politics (CUSP)](https://www.ucl.ac.uk/social-historical-sciences/centre-us-politics){target="_blank"}
+ - [School of Slavonic and East European Studies (SSEES)](https://www.ucl.ac.uk/arts-humanities/ssees/research/research-centres-and-seminar-series){target="_blank"}, including the Centre for the Study of Central Europe and the Centre for South-East European Studies
+ - [European Institute](https://www.ucl.ac.uk/european-institute/){target="_blank"}
 
 **KCL**
 
- - [Lau China Institute](https://www.kcl.ac.uk/lci)
- - [King's India Institute](https://www.kcl.ac.uk/india)
- - [King's Brazil Institute](https://www.kcl.ac.uk/kbi/about)
- - [King's Russia Institute](https://www.kcl.ac.uk/kri/about)
+ - [Lau China Institute](https://www.kcl.ac.uk/lci){target="_blank"}
+ - [King's India Institute](https://www.kcl.ac.uk/india){target="_blank"}
+ - [King's Brazil Institute](https://www.kcl.ac.uk/kbi/about){target="_blank"}
+ - [King's Russia Institute](https://www.kcl.ac.uk/kri/about){target="_blank"}
 
 **School of Advanced Study**
 
- - [Institute of Commonwealth Studies](https://commonwealth.sas.ac.uk)
- - [Centre for Latin American and Caribbean Studies (CLACS)](https://ilcs.sas.ac.uk/research-centres/centre-latin-american-caribbean-studies-clacs)
+ - [Institute of Commonwealth Studies](https://commonwealth.sas.ac.uk){target="_blank"}
+ - [Centre for Latin American and Caribbean Studies (CLACS)](https://ilcs.sas.ac.uk/research-centres/centre-latin-american-caribbean-studies-clacs){target="_blank"}
 
 ## Weekly syllabus
 
@@ -191,9 +191,9 @@ The table below summarizes each week's topic, seminar, country or regional focus
 
 This week, we use a popular and much-debated idea, the autocratization of the United States, to show how political scientists study regime change. By comparing an op-ed with a scholarly article on the same question, students learn to tell political commentary from political analysis.
 
- - [Core] Jan-Werner Müller. 2026. "[Are Trump's Most Blatant Authoritarian Moves Backfiring?](https://www.theguardian.com/commentisfree/2026/aug/03/trump-administration-authoritarianism)" *The Guardian*, August 3.
+ - [Core] Jan-Werner Müller. 2026. "[Are Trump's Most Blatant Authoritarian Moves Backfiring?](https://www.theguardian.com/commentisfree/2026/aug/03/trump-administration-authoritarianism){target="_blank"}" *The Guardian*, August 3.
 
- - [Core] Steven Levitsky and Lucan A. Way. 2026. "[Competitive Authoritarianism in America](https://www.journalofdemocracy.org/articles/competitive-authoritarianism-in-america/)." *Journal of Democracy* 37 (4): 5-25.
+ - [Core] Steven Levitsky and Lucan A. Way. 2026. "[Competitive Authoritarianism in America](https://www.journalofdemocracy.org/articles/competitive-authoritarianism-in-america/){target="_blank"}." *Journal of Democracy* 37 (4): 5-25.
 
 ### Further readings
 
@@ -201,7 +201,7 @@ This week, we use a popular and much-debated idea, the autocratization of the Un
 
  - Dimiter Toshkov. 2027. *Research Design in Political Science*. 2nd ed. London: Bloomsbury Academic. **Chapter 9: "Comparative Designs."**
 
- - Jordan Gans-Morse, Daniel W. Gingerich and Thomas B. Pepinsky. 2026. "[Comparative Politics and the New Area Studies](https://doi.org/10.1017/S153759272610632X)." *Perspectives on Politics*. Published online November 4, 2026.
+ - Jordan Gans-Morse, Daniel W. Gingerich and Thomas B. Pepinsky. 2026. "[Comparative Politics and the New Area Studies](https://doi.org/10.1017/S153759272610632X){target="_blank"}." *Perspectives on Politics*. Published online November 4, 2026.
 
 ## Week 2. Geography, natural resources and the environment
 
@@ -213,27 +213,27 @@ This week, we use a popular and much-debated idea, the autocratization of the Un
 
 We will examine the notion of the "resource curse" to learn why and how oil wealth matters for political development, from cross-national patterns to Iranian MPs seeking re-election. Students will also begin to learn how to read quantitative political research.
 
- - [Core] *The Economist*. 2005. "[The Paradox of Plenty](https://www.economist.com/special-report/2005/12/20/the-paradox-of-plenty)." December 20.
+ - [Core] *The Economist*. 2005. "[The Paradox of Plenty](https://www.economist.com/special-report/2005/12/20/the-paradox-of-plenty){target="_blank"}." December 20.
 
- - [Core] Paasha Mahdavi. 2015. "[How to Get Reelected If You Are an Iranian MP](https://goodauthority.org/news/how-to-get-reelected-if-you-are-an-iranian-mp/)." *Good Authority*, August 13.
+ - [Core] Paasha Mahdavi. 2015. "[How to Get Reelected If You Are an Iranian MP](https://goodauthority.org/news/how-to-get-reelected-if-you-are-an-iranian-mp/){target="_blank"}." *Good Authority*, August 13.
 
 ### Further readings
 
- - Michael L. Ross. 2001. "[Does Oil Hinder Democracy?](https://doi.org/10.1353/wp.2001.0011)" *World Politics* 53 (3): 325-61.
+ - Michael L. Ross. 2001. "[Does Oil Hinder Democracy?](https://doi.org/10.1353/wp.2001.0011){target="_blank"}" *World Politics* 53 (3): 325-61.
 
  - Macartan Humphreys, Jeffrey D. Sachs and Joseph E. Stiglitz. 2007. "Introduction: What Is the Problem with Natural Resource Wealth?" In *Escaping the Resource Curse*, eds. Macartan Humphreys et al. New York: Columbia University Press.
 
- - Michael L. Ross. 2008. "[Oil, Islam, and Women](https://doi.org/10.1017/S0003055408080040)." *American Political Science Review* 102 (1): 107-23.
+ - Michael L. Ross. 2008. "[Oil, Islam, and Women](https://doi.org/10.1017/S0003055408080040){target="_blank"}." *American Political Science Review* 102 (1): 107-23.
 
- - Anar K. Ahmadov. 2014. "[Oil, Democracy, and Context: A Meta-Analysis](https://doi.org/10.1177/0010414013495358)." *Comparative Political Studies* 47 (9): 1238-67.
+ - Anar K. Ahmadov. 2014. "[Oil, Democracy, and Context: A Meta-Analysis](https://doi.org/10.1177/0010414013495358){target="_blank"}." *Comparative Political Studies* 47 (9): 1238-67.
 
 ### Data and resources
 
- - [World Development Indicators](https://databank.worldbank.org/source/world-development-indicators), World Bank
+ - [World Development Indicators](https://databank.worldbank.org/source/world-development-indicators){target="_blank"}, World Bank
 
- - [Our World in Data](https://ourworldindata.org/)
+ - [Our World in Data](https://ourworldindata.org/){target="_blank"}
 
- - [Penn World Table](https://www.rug.nl/ggdc/productivity/pwt/)
+ - [Penn World Table](https://www.rug.nl/ggdc/productivity/pwt/){target="_blank"}
 
 ## Week 3. Corruption, conflict and history
 
@@ -247,31 +247,31 @@ We will examine the notion of the "resource curse" to learn why and how oil weal
 
 We explore how colonial legacies, especially the borders European powers drew, shape African politics and today's democratic struggles. Students learn how researchers use historical evidence and case studies to make causal claims, and how to connect long-run evidence to current events.
 
- - [Core] Tim Hyde. 2016. "[Are Colonial-Era Borders Drawn by Europeans Holding Africa Back?](https://www.aeaweb.org/research/are-colonial-era-borders-holding-africa-back)" *AEA Research Highlights*, July 13.
+ - [Core] Tim Hyde. 2016. "[Are Colonial-Era Borders Drawn by Europeans Holding Africa Back?](https://www.aeaweb.org/research/are-colonial-era-borders-holding-africa-back){target="_blank"}" *AEA Research Highlights*, July 13.
 
- - [Core] Steve Bloomfield. 2025. "[Winners in the Fight for Africa's Democracies Are Getting Hard to Find](https://observer.co.uk/news/international/article/winners-in-the-fight-for-africas-democracies-are-getting-hard-to-find)." *The Observer*, April 30.
+ - [Core] Steve Bloomfield. 2025. "[Winners in the Fight for Africa's Democracies Are Getting Hard to Find](https://observer.co.uk/news/international/article/winners-in-the-fight-for-africas-democracies-are-getting-hard-to-find){target="_blank"}." *The Observer*, April 30.
 
- - Jeffrey Herbst. 2014. *[States and Power in Africa: Comparative Lessons in Authority and Control](https://press.princeton.edu/node/61046)*. 2nd ed. Princeton, NJ: Princeton University Press. **Introduction.**
+ - Jeffrey Herbst. 2014. *[States and Power in Africa: Comparative Lessons in Authority and Control](https://press.princeton.edu/node/61046){target="_blank"}*. 2nd ed. Princeton, NJ: Princeton University Press. **Introduction.**
 
 ### Further readings
 
- - Paul Collier and Jan Willem Gunning. 1999. "[Why Has Africa Grown Slowly?](https://doi.org/10.1257/jep.13.3.3)" *Journal of Economic Perspectives* 13 (3): 3-22.
+ - Paul Collier and Jan Willem Gunning. 1999. "[Why Has Africa Grown Slowly?](https://doi.org/10.1257/jep.13.3.3){target="_blank"}" *Journal of Economic Perspectives* 13 (3): 3-22.
 
  - Rafael La Porta, Florencio Lopez-de-Silanes, Andrei Shleifer and Robert Vishny. 1999. "The Quality of Government." *Journal of Law, Economics, and Organization* 15 (1): 222-79.
 
- - William Easterly. 2001. [*The Elusive Quest for Growth*](https://mitpress.mit.edu/9780262050654/the-elusive-quest-for-growth/). Cambridge, MA: MIT Press. **Chapter 12: "Corruption and Growth."**
+ - William Easterly. 2001. [*The Elusive Quest for Growth*](https://mitpress.mit.edu/9780262050654/the-elusive-quest-for-growth/){target="_blank"}. Cambridge, MA: MIT Press. **Chapter 12: "Corruption and Growth."**
 
- - Lachlan McNamee. 2023. *[Settling for Less: Why States Colonize and Why They Stop](https://press.princeton.edu/books/hardcover/9780691237800/settling-for-less)*. Princeton, NJ: Princeton University Press.
+ - Lachlan McNamee. 2023. *[Settling for Less: Why States Colonize and Why They Stop](https://press.princeton.edu/books/hardcover/9780691237800/settling-for-less){target="_blank"}*. Princeton, NJ: Princeton University Press.
 
  <!-- - Bo Rothstein and Jan Teorell. 2008. "What Is Quality of Government? A Theory of Impartial Government Institutions." *Governance* 21 (2): 165-90. -->
 
 ### Data and resources
 
- - [Corruption Perceptions Index](https://www.transparency.org/en/cpi), Transparency International
+ - [Corruption Perceptions Index](https://www.transparency.org/en/cpi){target="_blank"}, Transparency International
 
- - [Quality of Government (QoG) Data](https://www.gu.se/en/quality-government/qog-data), Quality of Government Institute, University of Gothenburg
+ - [Quality of Government (QoG) Data](https://www.gu.se/en/quality-government/qog-data){target="_blank"}, Quality of Government Institute, University of Gothenburg
 
- - [Database of Political Institutions (DPI)](https://www.iadb.org/en/knowledge-resources/research-idb/research-datasets/database-political-institutions), Inter-American Development Bank
+ - [Database of Political Institutions (DPI)](https://www.iadb.org/en/knowledge-resources/research-idb/research-datasets/database-political-institutions){target="_blank"}, Inter-American Development Bank
 
 ## Week 4. Economic development and regime change
 
@@ -279,7 +279,7 @@ We explore how colonial legacies, especially the borders European powers drew, s
 
  - [Core] David J. Samuels. 2021. *Comparative Politics*. Updated 2nd ed. Hoboken, NJ: Pearson. **Read Chapter 5: "Regime Change."**
 
- - Daniel Treisman. 2020. "[Economic Development and Democracy: Predispositions and Triggers](https://doi.org/10.1146/annurev-polisci-050718-043546)." *Annual Review of Political Science* 23: 241-57.
+ - Daniel Treisman. 2020. "[Economic Development and Democracy: Predispositions and Triggers](https://doi.org/10.1146/annurev-polisci-050718-043546){target="_blank"}." *Annual Review of Political Science* 23: 241-57.
 
  - William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. *Foundations of Comparative Politics*. 2nd ed. Thousand Oaks, CA: CQ Press. **Chapter 5: "The Economic Determinants of Democracy and Dictatorship."**
 
@@ -287,15 +287,15 @@ We explore how colonial legacies, especially the borders European powers drew, s
 
 This week, we ask why rapid economic growth has not brought democracy to China, and illustrate how a single "deviant" case can be used to challenge and extend an influential theory.
 
- - [Core] Mary E. Gallagher. 2002. "[“Reform and Openness”: Why China's Economic Reforms Have Delayed Democracy](https://doi.org/10.1353/wp.2002.0009)." *World Politics* 54 (3): 338-72. **Read pp. 338-46.**
+ - [Core] Mary E. Gallagher. 2002. "[“Reform and Openness”: Why China's Economic Reforms Have Delayed Democracy](https://doi.org/10.1353/wp.2002.0009){target="_blank"}." *World Politics* 54 (3): 338-72. **Read pp. 338-46.**
 
- - Bruce Bueno de Mesquita and George W. Downs. 2005. "[Development and Democracy](https://www.jstor.org/stable/25054153)." *Foreign Affairs* 84 (5): 77-86.
+ - Bruce Bueno de Mesquita and George W. Downs. 2005. "[Development and Democracy](https://www.jstor.org/stable/25054153){target="_blank"}." *Foreign Affairs* 84 (5): 77-86.
 
 ### Further readings
 
- - Seymour Martin Lipset. 1959. "[Some Social Requisites of Democracy: Economic Development and Political Legitimacy](https://doi.org/10.2307/1951731)." *American Political Science Review* 53 (1): 69-105.
+ - Seymour Martin Lipset. 1959. "[Some Social Requisites of Democracy: Economic Development and Political Legitimacy](https://doi.org/10.2307/1951731){target="_blank"}." *American Political Science Review* 53 (1): 69-105.
 
- - Douglass C. North and Barry R. Weingast. 1989. "[Constitutions and Commitment: The Evolution of Institutions Governing Public Choice in Seventeenth-Century England](https://doi.org/10.1017/S0022050700009451)." *Journal of Economic History* 49 (4): 803-32.
+ - Douglass C. North and Barry R. Weingast. 1989. "[Constitutions and Commitment: The Evolution of Institutions Governing Public Choice in Seventeenth-Century England](https://doi.org/10.1017/S0022050700009451){target="_blank"}." *Journal of Economic History* 49 (4): 803-32.
 
  - Carles Boix. 2003. *Democracy and Redistribution*. Cambridge: Cambridge University Press.
 
@@ -303,7 +303,7 @@ This week, we ask why rapid economic growth has not brought democracy to China, 
 
  - Ben W. Ansell and David J. Samuels. 2014. *Inequality and Democratization: An Elite-Competition Approach*. Cambridge: Cambridge University Press.
 
- - Daniel Treisman. 2020. "[Democracy by Mistake: How the Errors of Autocrats Trigger Transitions to Freer Government](https://doi.org/10.1017/S0003055420000180)." *American Political Science Review* 114 (3): 792-810.
+ - Daniel Treisman. 2020. "[Democracy by Mistake: How the Errors of Autocrats Trigger Transitions to Freer Government](https://doi.org/10.1017/S0003055420000180){target="_blank"}." *American Political Science Review* 114 (3): 792-810.
 
 ## Week 5. Comparative authoritarianism
 
@@ -311,7 +311,7 @@ This week, we ask why rapid economic growth has not brought democracy to China, 
 
  - [Core] David J. Samuels. 2021. *Comparative Politics*. Updated 2nd ed. Hoboken, NJ: Pearson. **Read Chapter 4: "Non-Democratic Political Regimes."**
 
- - Andrea Kendall-Taylor and Erica Frantz. 2015. "[How Democratic Institutions Are Making Dictatorships More Durable](https://goodauthority.org/?p=66088)." *Monkey Cage*, *The Washington Post*, March 19.
+ - Andrea Kendall-Taylor and Erica Frantz. 2015. "[How Democratic Institutions Are Making Dictatorships More Durable](https://goodauthority.org/?p=66088){target="_blank"}." *Monkey Cage*, *The Washington Post*, March 19.
 
  - Bruce Bueno de Mesquita and Alastair Smith. 2011. *The Dictator's Handbook: Why Bad Behavior Is Almost Always Good Politics*. New York: PublicAffairs. **Chapter 1.**
 
@@ -323,9 +323,9 @@ We assess Amartya Sen's claim that famines do not occur in functioning democraci
 
  - [Core] Amartya Sen. 1999. *Development as Freedom*. New York: Alfred A. Knopf. **Read Chapter 7: "Famines and Other Crises."**
 
- - [Core] Jonas Gamso. 2025. "[Hunger Rises as Food Aid Falls - and Those Living under Autocratic Systems Bear the Brunt](https://theconversation.com/hunger-rises-as-food-aid-falls-and-those-living-under-autocratic-systems-bear-the-brunt-247759)." *The Conversation*, February 4.
+ - [Core] Jonas Gamso. 2025. "[Hunger Rises as Food Aid Falls - and Those Living under Autocratic Systems Bear the Brunt](https://theconversation.com/hunger-rises-as-food-aid-falls-and-those-living-under-autocratic-systems-bear-the-brunt-247759){target="_blank"}." *The Conversation*, February 4.
 
- - Thomas Pepinsky. 2017. "[Life in Authoritarian States Is Mostly Boring and Tolerable](http://www.vox.com/the-big-idea/2017/1/9/14207302/authoritarian-states-boring-tolerable-fascism-trump)." *Vox*, January 9.
+ - Thomas Pepinsky. 2017. "[Life in Authoritarian States Is Mostly Boring and Tolerable](http://www.vox.com/the-big-idea/2017/1/9/14207302/authoritarian-states-boring-tolerable-fascism-trump){target="_blank"}." *Vox*, January 9.
 
 ### Further readings
 
@@ -341,11 +341,11 @@ We assess Amartya Sen's claim that famines do not occur in functioning democraci
 
 ### Data and resources
 
- - [Autocratic Regimes Data](https://sites.psu.edu/dictators/), Barbara Geddes, Joseph Wright and Erica Frantz
+ - [Autocratic Regimes Data](https://sites.psu.edu/dictators/){target="_blank"}, Barbara Geddes, Joseph Wright and Erica Frantz
 
- - [Polity Project](https://www.systemicpeace.org/polityproject.html)
+ - [Polity Project](https://www.systemicpeace.org/polityproject.html){target="_blank"}
 
- - [Freedom in the World](https://freedomhouse.org/report/freedom-world), Freedom House
+ - [Freedom in the World](https://freedomhouse.org/report/freedom-world){target="_blank"}, Freedom House
 
 ## Week 6. Two visions of democracy and democratic backsliding
 
@@ -357,37 +357,37 @@ We assess Amartya Sen's claim that famines do not occur in functioning democraci
 
  - Arend Lijphart. 2012. *Patterns of Democracy: Government Forms and Performance in Thirty-Six Countries*. 2nd ed. New Haven, CT: Yale University Press. **Chapter 1.**
 
- - Anna Lührmann and Staffan I. Lindberg. 2019. "[A Third Wave of Autocratization Is Here: What Is New about It?](https://doi.org/10.1080/13510347.2019.1582029)" *Democratization* 26 (7): 1095-113.
+ - Anna Lührmann and Staffan I. Lindberg. 2019. "[A Third Wave of Autocratization Is Here: What Is New about It?](https://doi.org/10.1080/13510347.2019.1582029){target="_blank"}" *Democratization* 26 (7): 1095-113.
 
- - David J. Samuels. 2021. [*Comparative Politics*](https://www.pearson.com/subject-catalog/p/comparative-politics-updated-edition/P200000003052/9780135709894). Updated 2nd ed. Hoboken, NJ: Pearson. **Chapter 3: "Democratic Political Regimes."**
+ - David J. Samuels. 2021. [*Comparative Politics*](https://www.pearson.com/subject-catalog/p/comparative-politics-updated-edition/P200000003052/9780135709894){target="_blank"}. Updated 2nd ed. Hoboken, NJ: Pearson. **Chapter 3: "Democratic Political Regimes."**
 
 ### Seminar: Introducing the Varieties of Democracy (V-Dem) project
 
 We ask whether democracy is in global decline and how we would know. Students learn about measurement: how an abstract concept is turned into indicators, how expert-coded data are produced, and how to read democracy indices and their visualizations critically.
 
- - [Core] Bastian Herre. 2022. "[The 'Varieties of Democracy' Data: How Do Researchers Measure Democracy?](https://ourworldindata.org/vdem-electoral-democracy-data)" *Our World in Data*, November 30.
+ - [Core] Bastian Herre. 2022. "[The 'Varieties of Democracy' Data: How Do Researchers Measure Democracy?](https://ourworldindata.org/vdem-electoral-democracy-data){target="_blank"}" *Our World in Data*, November 30.
 
- - [Core] Marina Nord, David Altman, Tiago Fernandes, Ana Good God and Staffan I. Lindberg. 2026. [*Democracy Report 2026: Unraveling the Democratic Era?*](https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf) Gothenburg: V-Dem Institute, University of Gothenburg.
+ - [Core] Marina Nord, David Altman, Tiago Fernandes, Ana Good God and Staffan I. Lindberg. 2026. [*Democracy Report 2026: Unraveling the Democratic Era?*](https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf){target="_blank"} Gothenburg: V-Dem Institute, University of Gothenburg.
 
- - Staffan I. Lindberg et al. 2014. "[V-Dem: A New Way to Measure Democracy](https://www.journalofdemocracy.org/articles/v-dem-a-new-way-to-measure-democracy/)." *Journal of Democracy* 25 (3): 159-69.
+ - Staffan I. Lindberg et al. 2014. "[V-Dem: A New Way to Measure Democracy](https://www.journalofdemocracy.org/articles/v-dem-a-new-way-to-measure-democracy/){target="_blank"}." *Journal of Democracy* 25 (3): 159-69.
 
 ### Further readings
 
- - Sheri Berman. 1997. "[Civil Society and the Collapse of the Weimar Republic](https://doi.org/10.1353/wp.1997.0008)." *World Politics* 49 (3): 401-29.
+ - Sheri Berman. 1997. "[Civil Society and the Collapse of the Weimar Republic](https://doi.org/10.1353/wp.1997.0008){target="_blank"}." *World Politics* 49 (3): 401-29.
 
- - Andrew T. Little and Anne Meng. 2024. "[Measuring Democratic Backsliding](https://doi.org/10.1017/S104909652300063X)." *PS: Political Science & Politics* 57 (2): 149-61.
+ - Andrew T. Little and Anne Meng. 2024. "[Measuring Democratic Backsliding](https://doi.org/10.1017/S104909652300063X){target="_blank"}." *PS: Political Science & Politics* 57 (2): 149-61.
 
- - Larry M. Bartels. 2024. "[The Populist Phantom: Threats to Democracy Start at the Top](https://www.foreignaffairs.com/united-states/populist-phantom-threat-democracy-bartels)." *Foreign Affairs* 103 (6).
+ - Larry M. Bartels. 2024. "[The Populist Phantom: Threats to Democracy Start at the Top](https://www.foreignaffairs.com/united-states/populist-phantom-threat-democracy-bartels){target="_blank"}." *Foreign Affairs* 103 (6).
 
- - Nic Cheeseman, Marie-Eve Desrosiers and Edem E. Selormey. 2026. "[Rethinking Pathways of Autocratisation and Democratic Resilience in Comparative Perspective](https://doi.org/10.1017/gov.2026.10050)." *Government and Opposition* 61: e29.
+ - Nic Cheeseman, Marie-Eve Desrosiers and Edem E. Selormey. 2026. "[Rethinking Pathways of Autocratisation and Democratic Resilience in Comparative Perspective](https://doi.org/10.1017/gov.2026.10050){target="_blank"}." *Government and Opposition* 61: e29.
 
 ### Data and resources
 
- - [Constitute](https://www.constituteproject.org/)
+ - [Constitute](https://www.constituteproject.org/){target="_blank"}
 
- - [Comparative Constitutions Project](https://comparativeconstitutionsproject.org/)
+ - [Comparative Constitutions Project](https://comparativeconstitutionsproject.org/){target="_blank"}
 
- - [Varieties of Democracy (V-Dem)](https://www.v-dem.net/), V-Dem Institute, University of Gothenburg
+ - [Varieties of Democracy (V-Dem)](https://www.v-dem.net/){target="_blank"}, V-Dem Institute, University of Gothenburg
 
 ## Week 7. Executive structures
 
@@ -395,17 +395,17 @@ We ask whether democracy is in global decline and how we would know. Students le
 
  - [Core] William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. *Foundations of Comparative Politics*. 2nd ed. Thousand Oaks, CA: CQ Press. **Read Chapter 10: "Parliamentary, Presidential, and Semi-Presidential Democracies."**
 
- - James Madison. 1788. "[Federalist No. 51: The Structure of the Government Must Furnish the Proper Checks and Balances Between the Different Departments](https://guides.loc.gov/federalist-papers/text-51-60)." In *The Federalist Papers*, by Alexander Hamilton, James Madison and John Jay.
+ - James Madison. 1788. "[Federalist No. 51: The Structure of the Government Must Furnish the Proper Checks and Balances Between the Different Departments](https://guides.loc.gov/federalist-papers/text-51-60){target="_blank"}." In *The Federalist Papers*, by Alexander Hamilton, James Madison and John Jay.
 
 ### Seminar: How powerful are US presidents?
 
 We will critically discuss the sources of presidential power in the United States, both in the Constitution and in practice, to see how that power varies across administrations. In doing so, we will critically review how institutions and leadership shape politics. We will combine different kinds of evidence, including legal analysis, public opinion surveys and historical data, to reach an overall judgment.
 
- - [Core] Erin Peterson. 2019. "[Presidential Power Surges](https://hls.harvard.edu/today/presidential-power-surges/)." *Harvard Law Today*, July 17.
+ - [Core] Erin Peterson. 2019. "[Presidential Power Surges](https://hls.harvard.edu/today/presidential-power-surges/){target="_blank"}." *Harvard Law Today*, July 17.
 
- - [Core] Andy Cerda and Steven Shepard. 2025. "[Most Americans Think Trump Is Trying to Exercise More Power than Previous Presidents](https://www.pewresearch.org/short-reads/2025/10/08/most-americans-think-trump-is-trying-to-exercise-more-power-than-previous-presidents/)." *Pew Research Center*, October 8.
+ - [Core] Andy Cerda and Steven Shepard. 2025. "[Most Americans Think Trump Is Trying to Exercise More Power than Previous Presidents](https://www.pewresearch.org/short-reads/2025/10/08/most-americans-think-trump-is-trying-to-exercise-more-power-than-previous-presidents/){target="_blank"}." *Pew Research Center*, October 8.
 
- - Ed Gargan. 2025. "[Both Houses and a Supreme Court Supermajority: How Trump's Power Compares Historically](https://www.theguardian.com/us-news/ng-interactive/2025/jan/13/both-houses-and-a-supreme-court-supermajority-how-trumps-power-compares-historically)." *The Guardian*, January 13.
+ - Ed Gargan. 2025. "[Both Houses and a Supreme Court Supermajority: How Trump's Power Compares Historically](https://www.theguardian.com/us-news/ng-interactive/2025/jan/13/both-houses-and-a-supreme-court-supermajority-how-trumps-power-compares-historically){target="_blank"}." *The Guardian*, January 13.
 
 ### Further readings
 
@@ -415,25 +415,25 @@ We will critically discuss the sources of presidential power in the United State
 
 ### Data and resources
 
- - [Archigos](https://www.rochester.edu/college/faculty/hgoemans/data.htm), Hein Goemans, Kristian Skrede Gleditsch and Giacomo Chiozza
+ - [Archigos](https://www.rochester.edu/college/faculty/hgoemans/data.htm){target="_blank"}, Hein Goemans, Kristian Skrede Gleditsch and Giacomo Chiozza
 
- - [Global Leadership Project](https://globalleadershipproject.net/), John Gerring et al.
+ - [Global Leadership Project](https://globalleadershipproject.net/){target="_blank"}, John Gerring et al.
 
- - [The American Presidency Project](https://www.presidency.ucsb.edu/), UC Santa Barbara
+ - [The American Presidency Project](https://www.presidency.ucsb.edu/){target="_blank"}, UC Santa Barbara
 
- - [WhoGov](https://politicscentre.nuffield.ox.ac.uk/whogov-dataset/), Jacob Nyrup and Stuart Bramwell
+ - [WhoGov](https://politicscentre.nuffield.ox.ac.uk/whogov-dataset/){target="_blank"}, Jacob Nyrup and Stuart Bramwell
 
 ## Week 8. Electoral systems, political parties and voting
 
 ### Foundation
 
- - [Core] Arend Lijphart. 2012. [*Patterns of Democracy: Government Forms and Performance in Thirty-Six Countries*](https://doi.org/10.12987/9780300189124). 2nd ed. New Haven, CT: Yale University Press. **Read Chapter 8: "Electoral Systems: Majority and Plurality Methods Versus Proportional Representation."**
+ - [Core] Arend Lijphart. 2012. [*Patterns of Democracy: Government Forms and Performance in Thirty-Six Countries*](https://doi.org/10.12987/9780300189124){target="_blank"}. 2nd ed. New Haven, CT: Yale University Press. **Read Chapter 8: "Electoral Systems: Majority and Plurality Methods Versus Proportional Representation."**
 
  - Maurice Duverger. 1954. *Political Parties: Their Organization and Activity in the Modern State*. Trans. Barbara North and Robert North. London: Methuen. **Book II, Chapter 1: "The Number of Parties."**
 
  - Seymour Martin Lipset and Stein Rokkan. 1967. "Cleavage Structures, Party Systems, and Voter Alignments: An Introduction." In *Party Systems and Voter Alignments: Cross-National Perspectives*, eds. Seymour Martin Lipset and Stein Rokkan. New York: Free Press.
 
- - William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. [*Foundations of Comparative Politics*](https://blackwells.co.uk/bookshop/product/Foundations-of-Comparative-Politics-by-William-Roberts-Clark-Matt-Golder-Sona-Nadenichek-Golder/9781071895313). 2nd ed. Thousand Oaks, CA: CQ Press. **Chapters 11-12.**
+ - William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. [*Foundations of Comparative Politics*](https://blackwells.co.uk/bookshop/product/Foundations-of-Comparative-Politics-by-William-Roberts-Clark-Matt-Golder-Sona-Nadenichek-Golder/9781071895313){target="_blank"}. 2nd ed. Thousand Oaks, CA: CQ Press. **Chapters 11-12.**
 
  <!-- - *The Economist*. 2015. "With Different Rules." December 28. -->
 
@@ -441,11 +441,11 @@ We will critically discuss the sources of presidential power in the United State
 
 We ask why voters elect candidates with criminal records, and what determines who runs for office. Students learn how field experiments and other research designs are used to identify the effects of candidate selection and voter information.
 
- - [Core] Milan Vaishnav. 2017. "[A Look at Why 'Crime Pays' in Indian Politics](https://carnegieendowment.org/russia-eurasia/posts/2017/02/a-look-at-why-crime-pays-in-indian-politics)." *Carnegie Endowment for International Peace*, February 11. Originally published by NPR.
+ - [Core] Milan Vaishnav. 2017. "[A Look at Why 'Crime Pays' in Indian Politics](https://carnegieendowment.org/russia-eurasia/posts/2017/02/a-look-at-why-crime-pays-in-indian-politics){target="_blank"}." *Carnegie Endowment for International Peace*, February 11. Originally published by NPR.
 
- - [Core] *VoxDev*. 2024. "[Getting Good Politicians into Politics](https://voxdev.org/topic/institutions-political-economy/getting-good-politicians-politics)." April 11.
+ - [Core] *VoxDev*. 2024. "[Getting Good Politicians into Politics](https://voxdev.org/topic/institutions-political-economy/getting-good-politicians-politics){target="_blank"}." April 11.
 
- - [Core] Mandar Oak and Peter Mayer. 2026. "[Why Did Indian Lawmakers Vote against Ensuring More Women in Parliament?](https://theconversation.com/why-did-indian-lawmakers-vote-against-ensuring-more-women-in-parliament-281535)" *The Conversation*, April 29.
+ - [Core] Mandar Oak and Peter Mayer. 2026. "[Why Did Indian Lawmakers Vote against Ensuring More Women in Parliament?](https://theconversation.com/why-did-indian-lawmakers-vote-against-ensuring-more-women-in-parliament-281535){target="_blank"}" *The Conversation*, April 29.
 
 ### Further readings
 
@@ -455,17 +455,17 @@ We ask why voters elect candidates with criminal records, and what determines wh
 
  - Kathleen Bawn, Martin Cohen, David Karol, Seth Masket, Hans Noel and John Zaller. 2012. "A Theory of Political Parties: Groups, Policy Demands and Nominations in American Politics." *Perspectives on Politics* 10 (3): 571-97.
 
- - George K. Ofosu. 2019. "[Do Fairer Elections Increase the Responsiveness of Politicians?](https://doi.org/10.1017/S0003055419000479)" *American Political Science Review* 113 (4): 963-79.
+ - George K. Ofosu. 2019. "[Do Fairer Elections Increase the Responsiveness of Politicians?](https://doi.org/10.1017/S0003055419000479){target="_blank"}" *American Political Science Review* 113 (4): 963-79.
 
 ### Data and resources
 
- - [Electoral Integrity Project](https://www.electoralintegrityproject.com/)
+ - [Electoral Integrity Project](https://www.electoralintegrityproject.com/){target="_blank"}
 
- - [International IDEA: Electoral Processes](https://www.idea.int/theme/electoral-processes)
+ - [International IDEA: Electoral Processes](https://www.idea.int/theme/electoral-processes){target="_blank"}
 
- - [Manifesto Project](https://manifesto-project.wzb.eu/)
+ - [Manifesto Project](https://manifesto-project.wzb.eu/){target="_blank"}
 
- - [National Elections Across Democracy and Autocracy (NELDA)](https://nelda.co/)
+ - [National Elections Across Democracy and Autocracy (NELDA)](https://nelda.co/){target="_blank"}
 
 ## Week 9. Federalism, bicameralism and plural societies
 
@@ -473,9 +473,9 @@ We ask why voters elect candidates with criminal records, and what determines wh
 
  - [Core] William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. *Foundations of Comparative Politics*. 2nd ed. Thousand Oaks, CA: CQ Press. **Read Chapter 13: "Institutional Veto Players."**
 
- - Arend Lijphart. 2012. [*Patterns of Democracy: Government Forms and Performance in Thirty-Six Countries*](https://doi.org/10.12987/9780300189124). 2nd ed. New Haven, CT: Yale University Press. **Chapters 10-11.**
+ - Arend Lijphart. 2012. [*Patterns of Democracy: Government Forms and Performance in Thirty-Six Countries*](https://doi.org/10.12987/9780300189124){target="_blank"}. 2nd ed. New Haven, CT: Yale University Press. **Chapters 10-11.**
 
- - Mahmoud Farag, Hae Ran Jung, Isabella C. Montini, Juliette Bourdeau de Fontenay and Satveer Ladhar. 2023. "[What Do We Know about Power Sharing after 50 Years?](https://doi.org/10.1017/gov.2022.26)" *Government and Opposition* 58 (4): 899-920.
+ - Mahmoud Farag, Hae Ran Jung, Isabella C. Montini, Juliette Bourdeau de Fontenay and Satveer Ladhar. 2023. "[What Do We Know about Power Sharing after 50 Years?](https://doi.org/10.1017/gov.2022.26){target="_blank"}" *Government and Opposition* 58 (4): 899-920.
 
 ### Seminar: Democracy in European plural societies
 
@@ -483,29 +483,29 @@ We examine how European democracies manage religious, ethnic and national divisi
 
  - [Core] *The Economist*. 2008. "How Much Is Enough?" November 8.
 
- - [Core] Stanford Immigration Policy Lab. 2017. "[The European Left's Wary Embrace of Muslim Voters](https://immigrationlab.org/2017/09/15/the-european-lefts-wary-embrace-of-muslim-voters/)." *Immigration Policy Lab*, September 15.
+ - [Core] Stanford Immigration Policy Lab. 2017. "[The European Left's Wary Embrace of Muslim Voters](https://immigrationlab.org/2017/09/15/the-european-lefts-wary-embrace-of-muslim-voters/){target="_blank"}." *Immigration Policy Lab*, September 15.
 
- - [Core] Cera Murtagh. 2022. "[Northern Ireland Is Politically Divided. Maybe That's Changing.](https://goodauthority.org/news/northern-ireland-is-politically-divided-maybe-thats-changing/)" *Monkey Cage*, *The Washington Post*, June 13.
+ - [Core] Cera Murtagh. 2022. "[Northern Ireland Is Politically Divided. Maybe That's Changing.](https://goodauthority.org/news/northern-ireland-is-politically-divided-maybe-thats-changing/){target="_blank"}" *Monkey Cage*, *The Washington Post*, June 13.
 
 ### Further readings
 
- - Ian Lustick. 1979. "[Stability in Deeply Divided Societies: Consociationalism versus Control](https://doi.org/10.2307/2009992)." *World Politics* 31 (3): 325-44.
+ - Ian Lustick. 1979. "[Stability in Deeply Divided Societies: Consociationalism versus Control](https://doi.org/10.2307/2009992){target="_blank"}." *World Politics* 31 (3): 325-44.
 
- - Mala Htun. 2004. "[Is Gender like Ethnicity? The Political Representation of Identity Groups](https://doi.org/10.1017/S1537592704040241)." *Perspectives on Politics* 2 (3): 439-58.
+ - Mala Htun. 2004. "[Is Gender like Ethnicity? The Political Representation of Identity Groups](https://doi.org/10.1017/S1537592704040241){target="_blank"}." *Perspectives on Politics* 2 (3): 439-58.
 
- - John McGarry and Brendan O'Leary. 2006. "[Consociational Theory, Northern Ireland's Conflict, and Its Agreement. Part 1: What Consociationalists Can Learn from Northern Ireland](https://www.jstor.org/stable/44484422)." *Government and Opposition* 41 (1): 43-63.
+ - John McGarry and Brendan O'Leary. 2006. "[Consociational Theory, Northern Ireland's Conflict, and Its Agreement. Part 1: What Consociationalists Can Learn from Northern Ireland](https://www.jstor.org/stable/44484422){target="_blank"}." *Government and Opposition* 41 (1): 43-63.
 
- - Philip G. Roeder. 2009. "[Ethnofederalism and the Mismanagement of Conflicting Nationalisms](https://doi.org/10.1080/13597560902753420)." *Regional & Federal Studies* 19 (2): 203-19.
+ - Philip G. Roeder. 2009. "[Ethnofederalism and the Mismanagement of Conflicting Nationalisms](https://doi.org/10.1080/13597560902753420){target="_blank"}." *Regional & Federal Studies* 19 (2): 203-19.
 
  - Rafaela M. Dancygier. 2017. *Dilemmas of Inclusion: Muslims in European Politics*. Princeton, NJ: Princeton University Press.
 
- - Catherine Boone. 2024. [*Inequality and Political Cleavage in Africa: Regionalism by Design*](https://www.cambridge.org/core/books/inequality-and-political-cleavage-in-africa/F224A9681A591EDF6C4FA11199B5A972). Cambridge: Cambridge University Press.
+ - Catherine Boone. 2024. [*Inequality and Political Cleavage in Africa: Regionalism by Design*](https://www.cambridge.org/core/books/inequality-and-political-cleavage-in-africa/F224A9681A591EDF6C4FA11199B5A972){target="_blank"}. Cambridge: Cambridge University Press.
 
 ### Data and resources
 
- - [All Minorities at Risk (AMAR)](https://jkbirnir.github.io/AMAR/), Jóhanna K. Birnir et al., University of Maryland
+ - [All Minorities at Risk (AMAR)](https://jkbirnir.github.io/AMAR/){target="_blank"}, Jóhanna K. Birnir et al., University of Maryland
 
- - [Ethnic Power Relations (EPR)](https://icr.ethz.ch/data/epr/), International Conflict Research, ETH Zurich
+ - [Ethnic Power Relations (EPR)](https://icr.ethz.ch/data/epr/){target="_blank"}, International Conflict Research, ETH Zurich
 
 ## Week 10. In-class final exam or mock constitutional design
 
