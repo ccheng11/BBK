@@ -52,7 +52,7 @@ You will complete a learning journal of no more than 1,000 words, based on a moc
 
 In either case, your journal should justify the key choices in your proposal, such as the type of executive, the electoral system and any power-sharing or federal arrangements, by drawing on the concepts, readings and discussions from throughout the term. You should also reflect on the trade-offs involved and, if you took part in the group exercise, on how discussions with your classmates shaped your choices. Although the mock design may be a group exercise, your learning journal must be your own individual work.
 
-### In-person exams (60%)
+### In-person exam (60%)
 
 The module concludes with a 3-hour in-person exam. The date will be confirmed in due course; if the exam takes place in Week 10, it will be held during class time. The exam covers material from across the whole module, including the lectures, the readings and our seminar discussions. Further guidance, including the format of the exam and the number of questions you will need to answer, will be provided in due course.
 
@@ -114,7 +114,7 @@ More specifically, each week's readings are organized into three types. Each typ
  - [The Conversation UK](https://theconversation.com/uk): academics write on current affairs for a general audience
  - [VoxDev](https://voxdev.org/): research summaries on development economics and political economy
 
-### Area studies centres across the University of London
+### Area studies across the University of London
 
 **LSE**
 
@@ -159,12 +159,12 @@ The table below summarizes each week's topic, seminar, country or regional focus
 | 2 | Geography, natural resources and the environment | How oil shapes politics | Cross-national; Iran | Reading quantitative research |
 | 3 | Corruption, conflict and history | Democracy and development in Africa | Sub-Saharan Africa | History and politics |
 | 4 | Economic development and regime change | Market reform and the lack of democratic transition in China | China | Single-country study and theory-building |
-| 5 | Comparative authoritarianism | Famines and dictatorships | Cross-national | Hypothesis testing |
+| 5 | Comparative authoritarianism | Dictators and famines | Cross-national | Hypothesis testing |
 | 6 | Two visions of democracy and democratic backsliding | Introducing the Varieties of Democracy (V-Dem) project | Cross-national | Measurement and index building |
 | 7 | Executive structures | How powerful are US presidents? | United States | Surveys |
 | 8 | Electoral systems, political parties and voting | Elections and candidate quality in India | India | Field experiments |
 | 9 | Federalism, bicameralism and plural societies | Democracy in European plural societies | Europe | Analytical narratives |
-| 10 | TBD | Mock constitutional design | Cross-national | Institutional design |
+| 10 | In-class final exam or mock constitutional design | Mock constitutional design | Cross-national | Institutional design |
 
 <!-- 
  - Week 1. Introduction and welcome: Why and how we compare
@@ -261,7 +261,9 @@ We explore how colonial legacies, especially the borders European powers drew, s
 
  - William Easterly. 2001. [*The Elusive Quest for Growth*](https://mitpress.mit.edu/9780262050654/the-elusive-quest-for-growth/). Cambridge, MA: MIT Press. **Chapter 12: "Corruption and Growth."**
 
- - Bo Rothstein and Jan Teorell. 2008. "What Is Quality of Government? A Theory of Impartial Government Institutions." *Governance* 21 (2): 165-90.
+ - Lachlan McNamee. 2023. *[Settling for Less: Why States Colonize and Why They Stop](https://press.princeton.edu/books/hardcover/9780691237800/settling-for-less)*. Princeton, NJ: Princeton University Press.
+
+ <!-- - Bo Rothstein and Jan Teorell. 2008. "What Is Quality of Government? A Theory of Impartial Government Institutions." *Governance* 21 (2): 165-90. -->
 
 ### Data and resources
 
@@ -301,7 +303,7 @@ This week, we ask why rapid economic growth has not brought democracy to China, 
 
  - Ben W. Ansell and David J. Samuels. 2014. *Inequality and Democratization: An Elite-Competition Approach*. Cambridge: Cambridge University Press.
 
-  - Daniel Treisman. 2020. "[Democracy by Mistake: How the Errors of Autocrats Trigger Transitions to Freer Government](https://doi.org/10.1017/S0003055420000180)." *American Political Science Review* 114 (3): 792-810.
+ - Daniel Treisman. 2020. "[Democracy by Mistake: How the Errors of Autocrats Trigger Transitions to Freer Government](https://doi.org/10.1017/S0003055420000180)." *American Political Science Review* 114 (3): 792-810.
 
 ## Week 5. Comparative authoritarianism
 
@@ -315,7 +317,7 @@ This week, we ask why rapid economic growth has not brought democracy to China, 
 
  - William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. *Foundations of Comparative Politics*. 2nd ed. Thousand Oaks, CA: CQ Press. **Chapter 8: "Varieties of Dictatorship."**
 
-### Seminar: Famines and dictatorships
+### Seminar: Dictators and famines
 
 We assess Amartya Sen's claim that famines do not occur in functioning democracies, and ask what regime type means for citizens' welfare and everyday lives. Students evaluate a famous empirical claim by examining how its key terms are defined and testing it against new cross-national evidence, and consider why life under authoritarian rule can seem ordinary for many citizens.
 
@@ -509,6 +511,6 @@ We examine how European democracies manage religious, ethnic and national divisi
 
 This week is reserved for either the in-person final exam (3 hours) or the mock constitutional design, and we will confirm which closer to the time. Further details will be provided in due course.
 
-If it is the mock design, you will be given a set of hypothetical political, social and economic conditions for a country and work with your classmates in groups to draft a coherent constitution for it, drawing on everything we have covered during the term. You will then write your second learning journal individually, reflecting on your group's proposal. If you cannot attend, you will complete the design exercise on your own.
+If it is the mock design, you will be given a set of political, social and economic conditions for a hypothetical country and work with your classmates in groups to draft a coherent constitution for it, drawing on everything we have covered during the term. You will then write your second learning journal individually, reflecting on your group's proposal. If you cannot attend, you will complete the design exercise on your own.
 
 If this week is the final exam, there will be no group exercise in class, and you will complete the design exercise individually as your second learning journal.
