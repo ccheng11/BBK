@@ -210,6 +210,8 @@ This week, we use a popular and much-debated idea, the autocratization of the Un
 
  - Barbara Geddes. 2003. *Paradigms and Sand Castles: Theory Building and Research Design in Comparative Politics*. Ann Arbor: University of Michigan Press. **Chapter 3: "How the Cases You Choose Affect the Answers You Get: Selection Bias and Related Issues."**
 
+ - Robert H. Bates. 2007. "From Case Studies to Social Science: A Strategy for Political Research." In *The Oxford Handbook of Comparative Politics*, eds. Carles Boix and Susan C. Stokes. Oxford: Oxford University Press.
+
  - Dimiter Toshkov. 2027. *Research Design in Political Science*. 2nd ed. London: Bloomsbury Academic. **Chapter 9: "Comparative Designs."**
 
  - Jordan Gans-Morse, Daniel W. Gingerich and Thomas B. Pepinsky. 2026. "[Comparative Politics and the New Area Studies](https://doi.org/10.1017/S153759272610632X)." *Perspectives on Politics*. Published online November 4, 2026.
