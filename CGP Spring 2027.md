@@ -80,6 +80,8 @@ More specifically, each week's readings are organized into three types. Each typ
 
  - **Further readings.** These are journal articles and book chapters by leading scholars. They present the main arguments and evidence that the lecture builds on, and show how political scientists test competing explanations. **These readings are all optional.**
 
+All *Core* readings are available either as PDFs uploaded to the relevant week on Moodle or through the hyperlinks in the weekly schedule. If a reading has no PDF, follow its link.
+
 ### Comparative politics
 
  - Carles Boix and Susan C. Stokes, eds. 2007. ***The Oxford Handbook of Comparative Politics***. Oxford: Oxford University Press.
