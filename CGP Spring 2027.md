@@ -21,12 +21,12 @@ The module is your gateway to upper-level modules in politics and international 
 Classes run every Tuesday in **Term 2 (Spring)**. We will meet in person, and attendance is compulsory. Students will choose whether to enroll in the afternoon or the evening session. Each session will begin with a 1.5-2-hour lecture, followed by seminars (about an hour) led by the lecturer and the TA respectively.
 
  - Afternoon session (2-5pm)
-    - Lecture: BCB 206
-    - Seminars: BCB 206 and BCB 210
+    - Lecture: (see My Birkbeck)
+    - Seminars: (see My Birkbeck)
 
  - Evening session (6-9pm)
-    - Lecture: GOR B16
-    - Seminars: GOR B16 and GOR 210
+    - Lecture: (see My Birkbeck)
+    - Seminars: (see My Birkbeck)
 
 Lectures introduce each week's topic and outline the main debates covered in the readings. They highlight the key questions and compare competing arguments and explanations. **Lectures are not a substitute for the readings (and vice versa).** They are designed to help you navigate the readings and to prepare you for more in-depth discussion in the seminar.
 
@@ -82,11 +82,11 @@ More specifically, each week's readings are organized into three types. Each typ
 
  - David J. Samuels. 2021. ***Comparative Politics***. Updated 2nd ed. Hoboken, NJ: Pearson. **An accessible textbook suitable for beginners to the field.**
 
- - William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. ***Foundations of Comparative Politics***. 2nd ed. Thousand Oaks, CA: CQ Press. **One of the most comprehensive textbooks available; highly recommended.**
+ - William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. ***[Foundations of Comparative Politics](https://app.kortext.com/borrow/3158027)*** (available through Birkbeck library). 2nd ed. Thousand Oaks, CA: CQ Press. **One of the most comprehensive textbooks available; highly recommended.**
 
 ### Political economy of development
 
- - William Easterly. 2001. ***The Elusive Quest for Growth: Economists' Adventures and Misadventures in the Tropics***. Cambridge, MA: MIT Press.
+ - William Easterly. 2001. ***[The Elusive Quest for Growth: Economists' Adventures and Misadventures in the Tropics](https://ebookcentral.proquest.com/lib/bbk/detail.action?docID=3338892)*** (available through Birkbeck library). Cambridge, MA: MIT Press.
 
  - Robert H. Bates. 2020. ***The Political Economy of Development: A Game Theoretic Approach***. Cambridge: Cambridge University Press.
 
@@ -96,7 +96,7 @@ More specifically, each week's readings are organized into three types. Each typ
 
  - Bruce Bueno de Mesquita and Alastair Smith. 2011. ***The Dictator's Handbook: Why Bad Behavior Is Almost Always Good Politics***. New York: PublicAffairs.
 
- - Arend Lijphart. 2012. ***Patterns of Democracy: Government Forms and Performance in Thirty-Six Countries***. 2nd ed. New Haven, CT: Yale University Press.
+ - Arend Lijphart. 2012. ***[Patterns of Democracy: Government Forms and Performance in Thirty-Six Countries](https://ebookcentral.proquest.com/lib/bbk/detail.action?docID=3421026)*** (available through Birkbeck library). 2nd ed. New Haven, CT: Yale University Press.
 
  - Sheri Berman. 2019. ***Democracy and Dictatorship in Europe***. New York: Oxford University Press.
 
@@ -126,7 +126,6 @@ More specifically, each week's readings are organized into three types. Each typ
 
  - [Saw Swee Hock Southeast Asia Centre](https://www.lse.ac.uk/seac)
  - [Phelan United States Centre](https://www.lse.ac.uk/united-states)
- - [Latin America and Caribbean Centre](https://www2.lse.ac.uk/lacc/about-us)
  - [Firoz Lalji Institute for Africa](https://www.lse.ac.uk/africa)
  - [European Institute](https://www.lse.ac.uk/european-institute/about-us.aspx)
 
@@ -191,7 +190,7 @@ The table below summarizes each week's topic, seminar, country or regional focus
 
  - [Core] David J. Samuels. 2021. [*Comparative Politics*](https://www.pearson.com/subject-catalog/p/comparative-politics-updated-edition/P200000003052/9780135709894). Updated 2nd ed. Hoboken, NJ: Pearson. **Read Chapter 1: "Doing Comparative Politics."**
 
- - William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. [*Foundations of Comparative Politics*](https://blackwells.co.uk/bookshop/product/Foundations-of-Comparative-Politics-by-William-Roberts-Clark-Matt-Golder-Sona-Nadenichek-Golder/9781071895313). 2nd ed. Thousand Oaks, CA: CQ Press. **Chapter 2: "What Is Science?"**
+ - William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. [*Foundations of Comparative Politics*](https://app.kortext.com/borrow/3158027) (available through Birkbeck library). 2nd ed. Thousand Oaks, CA: CQ Press. **Chapter 2: "What Is Science?"**
 
 ### Seminar: The autocratic turn of US democracy (or not)
 
@@ -265,7 +264,7 @@ We explore how colonial legacies, especially the borders European powers drew, s
 
  - Rafael La Porta, Florencio Lopez-de-Silanes, Andrei Shleifer and Robert Vishny. 1999. "The Quality of Government." *Journal of Law, Economics, and Organization* 15 (1): 222-79.
 
- - William Easterly. 2001. [*The Elusive Quest for Growth*](https://mitpress.mit.edu/9780262050654/the-elusive-quest-for-growth/). Cambridge, MA: MIT Press. **Chapter 12: "Corruption and Growth."**
+ - William Easterly. 2001. [*The Elusive Quest for Growth*](https://ebookcentral.proquest.com/lib/bbk/detail.action?docID=3338892) (available through Birkbeck library). Cambridge, MA: MIT Press. **Chapter 12: "Corruption and Growth."**
 
  - Lachlan McNamee. 2023. [*Settling for Less: Why States Colonize and Why They Stop*](https://press.princeton.edu/books/hardcover/9780691237800/settling-for-less). Princeton, NJ: Princeton University Press.
 
@@ -287,7 +286,7 @@ We explore how colonial legacies, especially the borders European powers drew, s
 
  - Daniel Treisman. 2020. "[Economic Development and Democracy: Predispositions and Triggers](https://doi.org/10.1146/annurev-polisci-050718-043546)." *Annual Review of Political Science* 23: 241-57.
 
- - William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. [*Foundations of Comparative Politics*](https://blackwells.co.uk/bookshop/product/Foundations-of-Comparative-Politics-by-William-Roberts-Clark-Matt-Golder-Sona-Nadenichek-Golder/9781071895313). 2nd ed. Thousand Oaks, CA: CQ Press. **Chapter 5: "The Economic Determinants of Democracy and Dictatorship."**
+ - William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. [*Foundations of Comparative Politics*](https://app.kortext.com/borrow/3158027) (available through Birkbeck library). 2nd ed. Thousand Oaks, CA: CQ Press. **Chapter 5: "The Economic Determinants of Democracy and Dictatorship."**
 
 ### Seminar: Market reform and the lack of democratic transition in China
 
@@ -323,7 +322,7 @@ This week, we ask why rapid economic growth has not brought democracy to China, 
 
  - Bruce Bueno de Mesquita and Alastair Smith. 2011. *The Dictator's Handbook: Why Bad Behavior Is Almost Always Good Politics*. New York: PublicAffairs. **Chapter 1.**
 
- - William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. [*Foundations of Comparative Politics*](https://blackwells.co.uk/bookshop/product/Foundations-of-Comparative-Politics-by-William-Roberts-Clark-Matt-Golder-Sona-Nadenichek-Golder/9781071895313). 2nd ed. Thousand Oaks, CA: CQ Press. **Chapter 8: "Varieties of Dictatorship."**
+ - William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. [*Foundations of Comparative Politics*](https://app.kortext.com/borrow/3158027) (available through Birkbeck library). 2nd ed. Thousand Oaks, CA: CQ Press. **Chapter 8: "Varieties of Dictatorship."**
 
 ### Seminar: Dictators and famines
 
@@ -363,7 +362,7 @@ We assess Amartya Sen's claim that famines do not occur in functioning democraci
 
  - Alexis de Tocqueville. [1835-40] 2000. *Democracy in America*. Trans. and ed. Harvey C. Mansfield and Delba Winthrop. Chicago: University of Chicago Press. **Volume 1, Part 2, Chapter 7.**
 
- - Arend Lijphart. 2012. [*Patterns of Democracy: Government Forms and Performance in Thirty-Six Countries*](https://doi.org/10.12987/9780300189124). 2nd ed. New Haven, CT: Yale University Press. **Chapter 1.**
+ - Arend Lijphart. 2012. [*Patterns of Democracy: Government Forms and Performance in Thirty-Six Countries*](https://ebookcentral.proquest.com/lib/bbk/detail.action?docID=3421026) (available through Birkbeck library). 2nd ed. New Haven, CT: Yale University Press. **Chapter 1.**
 
  - Anna Lührmann and Staffan I. Lindberg. 2019. "[A Third Wave of Autocratization Is Here: What Is New about It?](https://doi.org/10.1080/13510347.2019.1582029)" *Democratization* 26 (7): 1095-1113.
 
@@ -403,7 +402,7 @@ We ask whether democracy is in global decline and how we would know. Students le
 
 ### Foundation
 
- - [Core] William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. [*Foundations of Comparative Politics*](https://blackwells.co.uk/bookshop/product/Foundations-of-Comparative-Politics-by-William-Roberts-Clark-Matt-Golder-Sona-Nadenichek-Golder/9781071895313). 2nd ed. Thousand Oaks, CA: CQ Press. **Read Chapter 10: "Parliamentary, Presidential, and Semi-Presidential Democracies."**
+ - [Core] William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. [*Foundations of Comparative Politics*](https://app.kortext.com/borrow/3158027) (available through Birkbeck library). 2nd ed. Thousand Oaks, CA: CQ Press. **Read Chapter 10: "Parliamentary, Presidential, and Semi-Presidential Democracies."**
 
  - James Madison. 1788. "[Federalist No. 51: The Structure of the Government Must Furnish the Proper Checks and Balances Between the Different Departments](https://guides.loc.gov/federalist-papers/text-51-60)." In *The Federalist Papers*, by Alexander Hamilton, James Madison and John Jay.
 
@@ -437,13 +436,13 @@ We will critically discuss the sources of presidential power in the United State
 
 ### Foundation
 
- - [Core] Arend Lijphart. 2012. [*Patterns of Democracy: Government Forms and Performance in Thirty-Six Countries*](https://doi.org/10.12987/9780300189124). 2nd ed. New Haven, CT: Yale University Press. **Read Chapter 8: "Electoral Systems: Majority and Plurality Methods Versus Proportional Representation."**
+ - [Core] Arend Lijphart. 2012. [*Patterns of Democracy: Government Forms and Performance in Thirty-Six Countries*](https://ebookcentral.proquest.com/lib/bbk/detail.action?docID=3421026) (available through Birkbeck library). 2nd ed. New Haven, CT: Yale University Press. **Read Chapter 8: "Electoral Systems: Majority and Plurality Methods Versus Proportional Representation."**
 
  - Maurice Duverger. 1954. *Political Parties: Their Organization and Activity in the Modern State*. Trans. Barbara North and Robert North. London: Methuen. **Book II, Chapter 1: "The Number of Parties."**
 
  - Seymour Martin Lipset and Stein Rokkan. 1967. "Cleavage Structures, Party Systems, and Voter Alignments: An Introduction." In *Party Systems and Voter Alignments: Cross-National Perspectives*, eds. Seymour Martin Lipset and Stein Rokkan. New York: Free Press.
 
- - William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. [*Foundations of Comparative Politics*](https://blackwells.co.uk/bookshop/product/Foundations-of-Comparative-Politics-by-William-Roberts-Clark-Matt-Golder-Sona-Nadenichek-Golder/9781071895313). 2nd ed. Thousand Oaks, CA: CQ Press. **Chapters 11-12.**
+ - William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. [*Foundations of Comparative Politics*](https://app.kortext.com/borrow/3158027) (available through Birkbeck library). 2nd ed. Thousand Oaks, CA: CQ Press. **Chapters 11-12.**
 
  <!-- - *The Economist*. 2015. "With Different Rules." December 28. -->
 
@@ -481,9 +480,13 @@ We ask why voters elect candidates with criminal records, and what determines wh
 
 ### Foundation
 
- - [Core] William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. [*Foundations of Comparative Politics*](https://blackwells.co.uk/bookshop/product/Foundations-of-Comparative-Politics-by-William-Roberts-Clark-Matt-Golder-Sona-Nadenichek-Golder/9781071895313). 2nd ed. Thousand Oaks, CA: CQ Press. **Read Chapter 13: "Institutional Veto Players."**
+ - [Core] William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. [*Foundations of Comparative Politics*](https://app.kortext.com/borrow/3158027) (available through Birkbeck library). 2nd ed. Thousand Oaks, CA: CQ Press. **Read Chapter 13: "Institutional Veto Players."**
 
- - Arend Lijphart. 2012. [*Patterns of Democracy: Government Forms and Performance in Thirty-Six Countries*](https://doi.org/10.12987/9780300189124). 2nd ed. New Haven, CT: Yale University Press. **Chapters 10-11.**
+ - Alfred Stepan. 1999. "[Federalism and Democracy: Beyond the US Model](https://www.journalofdemocracy.org/articles/federalism-and-democracy-beyond-the-u-s-model/)." *Journal of Democracy* 10 (4): 19-34.
+
+ - Mala Htun. 2004. "[Is Gender like Ethnicity? The Political Representation of Identity Groups](https://doi.org/10.1017/S1537592704040241)." *Perspectives on Politics* 2 (3): 439-58.
+
+ - Arend Lijphart. 2012. [*Patterns of Democracy: Government Forms and Performance in Thirty-Six Countries*](https://ebookcentral.proquest.com/lib/bbk/detail.action?docID=3421026) (available through Birkbeck library). 2nd ed. New Haven, CT: Yale University Press. **Chapters 10-11.**
 
  - Mahmoud Farag, Hae Ran Jung, Isabella C. Montini, Juliette Bourdeau de Fontenay and Satveer Ladhar. 2023. "[What Do We Know about Power Sharing after 50 Years?](https://doi.org/10.1017/gov.2022.26)" *Government and Opposition* 58 (4): 899-920.
 
@@ -499,11 +502,7 @@ We examine how European democracies manage religious, ethnic and national divisi
 
 ### Further readings
 
- <!-- - Ian Lustick. 1979. "[Stability in Deeply Divided Societies: Consociationalism versus Control](https://doi.org/10.2307/2009992)." *World Politics* 31 (3): 325-44. -->
-
- - Alfred Stepan. 1999. "[Federalism and Democracy: Beyond the US Model](https://www.journalofdemocracy.org/articles/federalism-and-democracy-beyond-the-u-s-model/)." *Journal of Democracy* 10 (4): 19-34.
-
- - Mala Htun. 2004. "[Is Gender like Ethnicity? The Political Representation of Identity Groups](https://doi.org/10.1017/S1537592704040241)." *Perspectives on Politics* 2 (3): 439-58.
+ - Ian Lustick. 1979. "[Stability in Deeply Divided Societies: Consociationalism versus Control](https://doi.org/10.2307/2009992)." *World Politics* 31 (3): 325-44.
 
  - John McGarry and Brendan O'Leary. 2006. "[Consociational Theory, Northern Ireland's Conflict, and Its Agreement. Part 1: What Consociationalists Can Learn from Northern Ireland](https://www.jstor.org/stable/44484422)." *Government and Opposition* 41 (1): 43-63.
 
@@ -526,3 +525,7 @@ This week is reserved for either the in-person final exam (3 hours) or the mock 
 If it is the mock design, you will be given a set of political, social and economic conditions for a hypothetical country and work with your classmates in groups to draft a coherent constitution for it, drawing on everything we have covered during the term. You will then write your second learning journal individually, reflecting on your group's proposal. If you cannot attend, you will complete the design exercise on your own.
 
 If this week is the final exam, there will be no group exercise in class, and you will complete the design exercise individually as your second learning journal.
+
+### Foundation
+
+ - [Core] William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. [*Foundations of Comparative Politics*](https://app.kortext.com/borrow/3158027) (available through Birkbeck library). 2nd ed. Thousand Oaks, CA: CQ Press. **Read Chapter 14: "Consequences of Democratic Institutions."**
