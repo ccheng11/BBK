@@ -160,13 +160,13 @@ The table below summarizes each week's topic, seminar, country or regional focus
 
 | Week | Topic | Seminar | Case | Skills |
 |---|---|---|---|---|
-| 1 | Introduction and welcome: Why and how we compare | The autocratic turn of US democracy (or not) | United States | Analysis vs commentary |
-| 2 | Geography, natural resources and the environment | How oil shapes politics | Cross-national; Iran | Reading quantitative research |
+| 1 | Introduction and welcome: Why and how we compare | The autocratic turn of US democracy | United States | Analysis vs commentary |
+| 2 | Geography, natural resources and the environment | Oil and politics | Cross-national; Iran | Reading quantitative research |
 | 3 | Corruption, conflict and history | Democracy and development in Africa | Sub-Saharan Africa | History and politics |
-| 4 | Economic development and regime change | Market reform and the lack of democratic transition in China | China | Single-country study and theory-building |
+| 4 | Economic development and regime change | Development without democratization in China | China | Single-country study and theory-building |
 | 5 | Comparative authoritarianism | Dictators and famines | Cross-national | Hypothesis testing |
-| 6 | Two visions of democracy and democratic backsliding | Introducing the Varieties of Democracy (V-Dem) project | Cross-national | Measurement and index building |
-| 7 | Executive structures | How powerful are US presidents? | United States | Surveys |
+| 6 | Two visions of democracy and democratic backsliding | The Varieties of Democracy (V-Dem) project | Cross-national | Measurement and index building |
+| 7 | Executive structures | The power of US presidents | United States | Surveys |
 | 8 | Electoral systems, political parties and voting | Elections and candidate quality in India | India | Field experiments |
 | 9 | Federalism, bicameralism and plural societies | Democracy in European plural societies | Europe | Analytical narratives |
 | 10 | In-class final exam or mock constitutional design | Mock constitutional design | Cross-national | Institutional design |
@@ -192,7 +192,7 @@ The table below summarizes each week's topic, seminar, country or regional focus
 
  - William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. [*Foundations of Comparative Politics*](https://app.kortext.com/borrow/3158027) (available through Birkbeck library). 2nd ed. Thousand Oaks, CA: CQ Press. **Chapter 2: "What Is Science?"**
 
-### Seminar: The autocratic turn of US democracy (or not)
+### Seminar: The autocratic turn of US democracy
 
 This week, we use a popular and much-debated idea, the autocratization of the United States, to show how political scientists study regime change. By comparing an op-ed with a scholarly article on the same question, students learn to tell political commentary from political analysis.
 
@@ -214,7 +214,7 @@ This week, we use a popular and much-debated idea, the autocratization of the Un
 
  - [Core] David N. Weil and Quamrul H. Ashraf. 2024. *Economic Growth*. 4th ed. London: Routledge. **Read Chapter 15: "Geography, Climate, and Natural Resources."**
 
-### Seminar: How oil shapes politics
+### Seminar: Oil and politics
 
 We will examine the notion of the "resource curse" to learn why and how oil wealth matters for political development, from cross-national patterns to Iranian MPs seeking re-election. Students will also begin to learn how to read quantitative political research.
 
@@ -288,7 +288,7 @@ We explore how colonial legacies, especially the borders European powers drew, s
 
  - William Roberts Clark, Matt Golder and Sona Nadenichek Golder. 2024. [*Foundations of Comparative Politics*](https://app.kortext.com/borrow/3158027) (available through Birkbeck library). 2nd ed. Thousand Oaks, CA: CQ Press. **Chapter 5: "The Economic Determinants of Democracy and Dictatorship."**
 
-### Seminar: Market reform and the lack of democratic transition in China
+### Seminar: Development without democratization in China
 
 This week, we ask why rapid economic growth has not brought democracy to China, and illustrate how a single "deviant" case can be used to challenge and extend an influential theory.
 
@@ -368,7 +368,7 @@ We assess Amartya Sen's claim that famines do not occur in functioning democraci
 
  - David J. Samuels. 2021. [*Comparative Politics*](https://www.pearson.com/subject-catalog/p/comparative-politics-updated-edition/P200000003052/9780135709894). Updated 2nd ed. Hoboken, NJ: Pearson. **Chapter 3: "Democratic Political Regimes."**
 
-### Seminar: Introducing the Varieties of Democracy (V-Dem) project
+### Seminar: The Varieties of Democracy (V-Dem) project
 
 We ask whether democracy is in global decline and how we would know. Students learn about measurement: how an abstract concept is turned into indicators, how expert-coded data are produced, and how to read democracy indices and their visualizations critically.
 
@@ -406,7 +406,7 @@ We ask whether democracy is in global decline and how we would know. Students le
 
  - James Madison. 1788. "[Federalist No. 51: The Structure of the Government Must Furnish the Proper Checks and Balances Between the Different Departments](https://guides.loc.gov/federalist-papers/text-51-60)." In *The Federalist Papers*, by Alexander Hamilton, James Madison and John Jay.
 
-### Seminar: How powerful are US presidents?
+### Seminar: The power of US presidents
 
 We will critically discuss the sources of presidential power in the United States, both in the Constitution and in practice, to see how that power varies across administrations. In doing so, we will critically review how institutions and leadership shape politics. We will combine different kinds of evidence, including legal analysis, public opinion surveys and historical data, to reach an overall judgment.
 
