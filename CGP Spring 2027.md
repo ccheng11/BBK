@@ -42,6 +42,8 @@ You will complete a learning journal of no more than 1,000 words. This is an abs
 
 Your journal should go beyond describing the event. Show that you can apply the tools of comparative politics to offer a clear, well-evidenced explanation, drawing on the readings and on our discussions in class. You should also reflect on how the module has shaped your understanding of the event, for example by showing how a concept or seminar discussion led you to see it differently.
 
+**Use the module concepts and readings.** You should engage with relevant concepts from the module and cite the readings that discuss them, referring to these readings explicitly in your text. Do not simply name a concept or a reading: explain what it means and show how it helps your analysis. The readings you cite can include any reading listed in the weekly schedule, whether or not it is marked as *Core*.
+
 <!-- 
  https://www.chathamhouse.org/publications/the-world-today/2025-12/world-2026?googsrc=ai-uk
  https://www.chathamhouse.org/publications/the-world-today/2025-12/world-2026?googsrc=ai-uk
@@ -57,6 +59,8 @@ You will complete a learning journal of no more than 1,000 words, based on a moc
  - If Week 10 is the final exam: there will be no group exercise in class. Your journal will be the exercise itself, in which you draft and justify your own constitutional proposal for the hypothetical country.
 
 In either case, your journal should justify the key choices in your proposal, such as the type of executive, the electoral system and any power-sharing or federal arrangements, by drawing on the concepts, readings and discussions from throughout the term. You should also reflect on the trade-offs involved and, if you took part in the group exercise, on how discussions with your classmates shaped your choices. Although the mock design may be a group exercise, your learning journal must be your own individual work.
+
+**Use the module concepts and readings.** You should engage with relevant concepts from the module and cite the readings that discuss them, referring to these readings explicitly in your text. Do not simply name a concept or a reading: explain what it means and show how it helps your analysis. The readings you cite can include any reading listed in the weekly schedule, whether or not it is marked as *Core*.
 
 ### In-person exam (60%)
 
